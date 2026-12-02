@@ -79,6 +79,7 @@ export function extractCurriculumWords() {
 
   const wordsMap = new Map();
 
+  // Pass 1: Core unit words (ensures officialAudio takes precedence over any extraWords overlap)
   for (const level of smartPhonics.levels || []) {
     for (const unit of level.units || []) {
       for (const w of unit.words || []) {
@@ -111,6 +112,27 @@ export function extractCurriculumWords() {
               });
             }
           }
+        }
+      }
+    }
+  }
+
+  // Pass 2: Extra words across all units
+  for (const level of smartPhonics.levels || []) {
+    for (const unit of level.units || []) {
+      for (const ew of unit.extraWords || []) {
+        const text = typeof ew === "string" ? ew : ew?.word;
+        const trimmed = String(text || "").trim();
+        if (trimmed.length <= 1) continue;
+        const slug = toWordSlug(trimmed);
+        if (slug && !wordsMap.has(slug)) {
+          wordsMap.set(slug, {
+            word: trimmed,
+            slug,
+            officialAudio: null,
+            level: level.id,
+            unit: unit.id,
+          });
         }
       }
     }
@@ -233,8 +255,9 @@ export async function synthesizeToFile(text, voiceId, targetPath, apiKey) {
     ],
   };
 
+  const maxAttempts = 5;
   let attempt = 0;
-  while (attempt < 3) {
+  while (attempt < maxAttempts) {
     attempt++;
     try {
       const res = await fetch(url, {
@@ -245,6 +268,17 @@ export async function synthesizeToFile(text, voiceId, targetPath, apiKey) {
         },
         body: JSON.stringify(payload),
       });
+
+      if (res.status === 429) {
+        const errText = await res.text();
+        if (attempt >= maxAttempts) {
+          throw new Error(`HTTP 429: ${errText}`);
+        }
+        const waitMs = 4000 * attempt;
+        console.warn(`[Retry ${attempt}/${maxAttempts}] ${path.basename(targetPath)}: HTTP 429 rate limit. Backing off ${waitMs / 1000}s...`);
+        await new Promise((r) => setTimeout(r, waitMs));
+        continue;
+      }
 
       if (!res.ok) {
         const errText = await res.text();
@@ -258,8 +292,8 @@ export async function synthesizeToFile(text, voiceId, targetPath, apiKey) {
       }
       return fs.statSync(targetPath).size;
     } catch (err) {
-      if (attempt >= 3) throw err;
-      console.warn(`[Retry ${attempt}] ${path.basename(targetPath)}: ${err.message}. Retrying in 1.5s...`);
+      if (attempt >= maxAttempts) throw err;
+      console.warn(`[Retry ${attempt}/${maxAttempts}] ${path.basename(targetPath)}: ${err.message}. Retrying in 1.5s...`);
       await new Promise((r) => setTimeout(r, 1500));
     }
   }
@@ -427,8 +461,8 @@ async function main() {
 
     console.log(`\n[Word Audio] Generating ${missingTasks.length} audio file(s) via ElevenLabs (${ELEVENLABS_MODEL_ID})...`);
 
-    // Worker pool concurrency of 2 for fast & safe generation without 429 rate limit
-    const CONCURRENCY = 2;
+    // Worker pool concurrency of 3 for fast & safe generation without 429 rate limit
+    const CONCURRENCY = 3;
     let completed = 0;
     let taskIndex = 0;
 
@@ -459,7 +493,7 @@ async function main() {
         }
 
         // Small pause between worker calls
-        await new Promise((r) => setTimeout(r, 250));
+        await new Promise((r) => setTimeout(r, 200));
       }
     }
 

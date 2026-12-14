@@ -59,6 +59,21 @@ export const MALE_VOICES = [
   { id: "N2lVS1w4EtoT3dr4eOWO", name: "Callum", gender: "MALE" },
 ];
 
+export const FRY_100_WORDS = [
+  "the", "of", "and", "a", "to", "in", "is", "you", "that", "it",
+  "he", "was", "for", "on", "are", "as", "with", "his", "they", "I",
+  "at", "be", "this", "have", "from",
+  "or", "one", "had", "by", "word", "but", "not", "what", "all", "were",
+  "we", "when", "your", "can", "said", "there", "use", "an", "each", "which",
+  "she", "do", "how", "their", "if",
+  "will", "up", "other", "about", "out", "many", "then", "them", "these", "so",
+  "some", "her", "would", "make", "like", "him", "into", "time", "has", "look",
+  "two", "more", "write", "go", "see",
+  "number", "no", "way", "could", "people", "my", "than", "first", "water", "been",
+  "call", "who", "oil", "its", "now", "find", "long", "down", "day", "did",
+  "get", "come", "made", "may", "part",
+];
+
 export function toWordSlug(word) {
   return String(word || "")
     .trim()
@@ -135,6 +150,21 @@ export function extractCurriculumWords() {
           });
         }
       }
+    }
+  }
+
+  // Pass 3: Fry First 100 Instant Words (includes 1-letter sight words like 'a' and 'I')
+  for (const fryWord of FRY_100_WORDS) {
+    const trimmed = String(fryWord || "").trim();
+    const slug = toWordSlug(trimmed);
+    if (slug && !wordsMap.has(slug)) {
+      wordsMap.set(slug, {
+        word: trimmed,
+        slug,
+        officialAudio: null,
+        level: "fry",
+        unit: "fry-100",
+      });
     }
   }
 
@@ -305,10 +335,10 @@ async function main() {
   const command = args[0] || "sync";
   const force = args.includes("--force");
 
-  let targetCount = 3;
+  let targetCount = 6;
   const countIdx = args.indexOf("--count");
   if (countIdx !== -1 && args[countIdx + 1]) {
-    targetCount = parseInt(args[countIdx + 1], 10) || 3;
+    targetCount = parseInt(args[countIdx + 1], 10) || 6;
   }
 
   const wordFilterIdx = args.indexOf("--word");
@@ -461,8 +491,8 @@ async function main() {
 
     console.log(`\n[Word Audio] Generating ${missingTasks.length} audio file(s) via ElevenLabs (${ELEVENLABS_MODEL_ID})...`);
 
-    // Worker pool concurrency of 3 for fast & safe generation without 429 rate limit
-    const CONCURRENCY = 3;
+    // Worker pool concurrency of 4 for fast & safe generation with 429 retry backoff
+    const CONCURRENCY = 4;
     let completed = 0;
     let taskIndex = 0;
 
@@ -493,7 +523,7 @@ async function main() {
         }
 
         // Small pause between worker calls
-        await new Promise((r) => setTimeout(r, 200));
+        await new Promise((r) => setTimeout(r, 100));
       }
     }
 

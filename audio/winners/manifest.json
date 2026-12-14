@@ -1,0 +1,2126 @@
+{
+  "updatedAt": 1797258808008,
+  "updatedAtISO": "2026-12-14T14:33:28.008Z",
+  "totalStudents": 26,
+  "totalTieClips": 10,
+  "students": {
+    "Asher": {
+      "studentName": "Asher",
+      "slug": "asher",
+      "usedVoiceIds": [
+        "cgSgspJ2msm6clMCkdW9",
+        "TX3LPaxmHKxFdv7VOQHJ",
+        "hpp4J3VqNfWAUOO0d1Us",
+        "N2lVS1w4EtoT3dr4eOWO"
+      ],
+      "usedVoiceNames": [
+        "Jessica",
+        "Liam",
+        "Bella",
+        "Callum"
+      ],
+      "files": [
+        "audio/winners/asher_win1.mp3",
+        "audio/winners/asher_win2.mp3",
+        "audio/winners/asher_win3.mp3",
+        "audio/winners/asher_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Asher! You win!",
+          "text": "[excited] Congratulations, Asher! You win!",
+          "file": "asher_win1.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Asher! Great job!",
+          "text": "[cheerful] Way to go, Asher! Great job!",
+          "file": "asher_win2.mp3",
+          "voice": {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "name": "Liam",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Asher is the winner!",
+          "text": "[playful] Hurray! Asher is the winner!",
+          "file": "asher_win3.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Asher! Victory!",
+          "text": "[encouraging] Amazing game, Asher! Victory!",
+          "file": "asher_win4.mp3",
+          "voice": {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "name": "Callum",
+            "gender": "MALE"
+          }
+        }
+      ]
+    },
+    "Chaeyeon": {
+      "studentName": "Chaeyeon",
+      "slug": "chaeyeon",
+      "usedVoiceIds": [
+        "iP95p4xoKVk53GoZ742B",
+        "FGY2WhTYpPnrIDTdsKH5",
+        "bIHbv24MWmeRgasZH58o",
+        "Z3R5wn05IrDiVCyEkUrK"
+      ],
+      "usedVoiceNames": [
+        "Chris",
+        "Laura",
+        "Will",
+        "Arabella"
+      ],
+      "files": [
+        "audio/winners/chaeyeon_win1.mp3",
+        "audio/winners/chaeyeon_win2.mp3",
+        "audio/winners/chaeyeon_win3.mp3",
+        "audio/winners/chaeyeon_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Chaeyeon! You win!",
+          "text": "[excited] Congratulations, Chaeyeon! You win!",
+          "file": "chaeyeon_win1.mp3",
+          "voice": {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "name": "Chris",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Chaeyeon! Great job!",
+          "text": "[cheerful] Way to go, Chaeyeon! Great job!",
+          "file": "chaeyeon_win2.mp3",
+          "voice": {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "name": "Laura",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Chaeyeon is the winner!",
+          "text": "[playful] Hurray! Chaeyeon is the winner!",
+          "file": "chaeyeon_win3.mp3",
+          "voice": {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "name": "Will",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Chaeyeon! Victory!",
+          "text": "[encouraging] Amazing game, Chaeyeon! Victory!",
+          "file": "chaeyeon_win4.mp3",
+          "voice": {
+            "id": "Z3R5wn05IrDiVCyEkUrK",
+            "name": "Arabella",
+            "gender": "FEMALE"
+          }
+        }
+      ]
+    },
+    "Chanha": {
+      "studentName": "Chanha",
+      "slug": "chanha",
+      "usedVoiceIds": [
+        "hpp4J3VqNfWAUOO0d1Us",
+        "cjVigY5qzO86Huf0OWal",
+        "EXAVITQu4vr4xnSDxMaL",
+        "nPczCjzI2devNBz1zQrb"
+      ],
+      "usedVoiceNames": [
+        "Bella",
+        "Eric",
+        "Sarah",
+        "Brian"
+      ],
+      "files": [
+        "audio/winners/chanha_win1.mp3",
+        "audio/winners/chanha_win2.mp3",
+        "audio/winners/chanha_win3.mp3",
+        "audio/winners/chanha_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Chanha! You win!",
+          "text": "[excited] Congratulations, Chanha! You win!",
+          "file": "chanha_win1.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Chanha! Great job!",
+          "text": "[cheerful] Way to go, Chanha! Great job!",
+          "file": "chanha_win2.mp3",
+          "voice": {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "name": "Eric",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Chanha is the winner!",
+          "text": "[playful] Hurray! Chanha is the winner!",
+          "file": "chanha_win3.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Chanha! Victory!",
+          "text": "[encouraging] Amazing game, Chanha! Victory!",
+          "file": "chanha_win4.mp3",
+          "voice": {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "name": "Brian",
+            "gender": "MALE"
+          }
+        }
+      ]
+    },
+    "Daniel": {
+      "studentName": "Daniel",
+      "slug": "daniel",
+      "usedVoiceIds": [
+        "N2lVS1w4EtoT3dr4eOWO",
+        "Z3R5wn05IrDiVCyEkUrK",
+        "pqHfZKP75CvOlQylNhV4",
+        "XrExE9yKIg1WjnnlVkGX"
+      ],
+      "usedVoiceNames": [
+        "Callum",
+        "Arabella",
+        "Bill",
+        "Matilda"
+      ],
+      "files": [
+        "audio/winners/daniel_win1.mp3",
+        "audio/winners/daniel_win2.mp3",
+        "audio/winners/daniel_win3.mp3",
+        "audio/winners/daniel_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Daniel! You win!",
+          "text": "[excited] Congratulations, Daniel! You win!",
+          "file": "daniel_win1.mp3",
+          "voice": {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "name": "Callum",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Daniel! Great job!",
+          "text": "[cheerful] Way to go, Daniel! Great job!",
+          "file": "daniel_win2.mp3",
+          "voice": {
+            "id": "Z3R5wn05IrDiVCyEkUrK",
+            "name": "Arabella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Daniel is the winner!",
+          "text": "[playful] Hurray! Daniel is the winner!",
+          "file": "daniel_win3.mp3",
+          "voice": {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "name": "Bill",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Daniel! Victory!",
+          "text": "[encouraging] Amazing game, Daniel! Victory!",
+          "file": "daniel_win4.mp3",
+          "voice": {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "name": "Matilda",
+            "gender": "FEMALE"
+          }
+        }
+      ]
+    },
+    "Danny": {
+      "studentName": "Danny",
+      "slug": "danny",
+      "usedVoiceIds": [
+        "EXAVITQu4vr4xnSDxMaL",
+        "bIHbv24MWmeRgasZH58o",
+        "cgSgspJ2msm6clMCkdW9",
+        "CwhRBWXzGAHq8TQ4Fs17"
+      ],
+      "usedVoiceNames": [
+        "Sarah",
+        "Will",
+        "Jessica",
+        "Roger"
+      ],
+      "files": [
+        "audio/winners/danny_win1.mp3",
+        "audio/winners/danny_win2.mp3",
+        "audio/winners/danny_win3.mp3",
+        "audio/winners/danny_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Danny! You win!",
+          "text": "[excited] Congratulations, Danny! You win!",
+          "file": "danny_win1.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Danny! Great job!",
+          "text": "[cheerful] Way to go, Danny! Great job!",
+          "file": "danny_win2.mp3",
+          "voice": {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "name": "Will",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Danny is the winner!",
+          "text": "[playful] Hurray! Danny is the winner!",
+          "file": "danny_win3.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Danny! Victory!",
+          "text": "[encouraging] Amazing game, Danny! Victory!",
+          "file": "danny_win4.mp3",
+          "voice": {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "name": "Roger",
+            "gender": "MALE"
+          }
+        }
+      ]
+    },
+    "Doyoon": {
+      "studentName": "Doyoon",
+      "slug": "doyoon",
+      "usedVoiceIds": [
+        "nPczCjzI2devNBz1zQrb",
+        "XrExE9yKIg1WjnnlVkGX",
+        "TX3LPaxmHKxFdv7VOQHJ",
+        "FGY2WhTYpPnrIDTdsKH5"
+      ],
+      "usedVoiceNames": [
+        "Brian",
+        "Matilda",
+        "Liam",
+        "Laura"
+      ],
+      "files": [
+        "audio/winners/doyoon_win1.mp3",
+        "audio/winners/doyoon_win2.mp3",
+        "audio/winners/doyoon_win3.mp3",
+        "audio/winners/doyoon_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Doyoon! You win!",
+          "text": "[excited] Congratulations, Doyoon! You win!",
+          "file": "doyoon_win1.mp3",
+          "voice": {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "name": "Brian",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Doyoon! Great job!",
+          "text": "[cheerful] Way to go, Doyoon! Great job!",
+          "file": "doyoon_win2.mp3",
+          "voice": {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "name": "Matilda",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Doyoon is the winner!",
+          "text": "[playful] Hurray! Doyoon is the winner!",
+          "file": "doyoon_win3.mp3",
+          "voice": {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "name": "Liam",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Doyoon! Victory!",
+          "text": "[encouraging] Amazing game, Doyoon! Victory!",
+          "file": "doyoon_win4.mp3",
+          "voice": {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "name": "Laura",
+            "gender": "FEMALE"
+          }
+        }
+      ]
+    },
+    "Felix": {
+      "studentName": "Felix",
+      "slug": "felix",
+      "usedVoiceIds": [
+        "cgSgspJ2msm6clMCkdW9",
+        "pqHfZKP75CvOlQylNhV4",
+        "hpp4J3VqNfWAUOO0d1Us",
+        "iP95p4xoKVk53GoZ742B"
+      ],
+      "usedVoiceNames": [
+        "Jessica",
+        "Bill",
+        "Bella",
+        "Chris"
+      ],
+      "files": [
+        "audio/winners/felix_win1.mp3",
+        "audio/winners/felix_win2.mp3",
+        "audio/winners/felix_win3.mp3",
+        "audio/winners/felix_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Felix! You win!",
+          "text": "[excited] Congratulations, Felix! You win!",
+          "file": "felix_win1.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Felix! Great job!",
+          "text": "[cheerful] Way to go, Felix! Great job!",
+          "file": "felix_win2.mp3",
+          "voice": {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "name": "Bill",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Felix is the winner!",
+          "text": "[playful] Hurray! Felix is the winner!",
+          "file": "felix_win3.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Felix! Victory!",
+          "text": "[encouraging] Amazing game, Felix! Victory!",
+          "file": "felix_win4.mp3",
+          "voice": {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "name": "Chris",
+            "gender": "MALE"
+          }
+        }
+      ]
+    },
+    "Gaon": {
+      "studentName": "Gaon",
+      "slug": "gaon",
+      "usedVoiceIds": [
+        "CwhRBWXzGAHq8TQ4Fs17",
+        "FGY2WhTYpPnrIDTdsKH5",
+        "cjVigY5qzO86Huf0OWal",
+        "Z3R5wn05IrDiVCyEkUrK"
+      ],
+      "usedVoiceNames": [
+        "Roger",
+        "Laura",
+        "Eric",
+        "Arabella"
+      ],
+      "files": [
+        "audio/winners/gaon_win1.mp3",
+        "audio/winners/gaon_win2.mp3",
+        "audio/winners/gaon_win3.mp3",
+        "audio/winners/gaon_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Gaon! You win!",
+          "text": "[excited] Congratulations, Gaon! You win!",
+          "file": "gaon_win1.mp3",
+          "voice": {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "name": "Roger",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Gaon! Great job!",
+          "text": "[cheerful] Way to go, Gaon! Great job!",
+          "file": "gaon_win2.mp3",
+          "voice": {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "name": "Laura",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Gaon is the winner!",
+          "text": "[playful] Hurray! Gaon is the winner!",
+          "file": "gaon_win3.mp3",
+          "voice": {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "name": "Eric",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Gaon! Victory!",
+          "text": "[encouraging] Amazing game, Gaon! Victory!",
+          "file": "gaon_win4.mp3",
+          "voice": {
+            "id": "Z3R5wn05IrDiVCyEkUrK",
+            "name": "Arabella",
+            "gender": "FEMALE"
+          }
+        }
+      ]
+    },
+    "Geonwoo": {
+      "studentName": "Geonwoo",
+      "slug": "geonwoo",
+      "usedVoiceIds": [
+        "hpp4J3VqNfWAUOO0d1Us",
+        "TX3LPaxmHKxFdv7VOQHJ",
+        "EXAVITQu4vr4xnSDxMaL",
+        "N2lVS1w4EtoT3dr4eOWO"
+      ],
+      "usedVoiceNames": [
+        "Bella",
+        "Liam",
+        "Sarah",
+        "Callum"
+      ],
+      "files": [
+        "audio/winners/geonwoo_win1.mp3",
+        "audio/winners/geonwoo_win2.mp3",
+        "audio/winners/geonwoo_win3.mp3",
+        "audio/winners/geonwoo_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Geonwoo! You win!",
+          "text": "[excited] Congratulations, Geonwoo! You win!",
+          "file": "geonwoo_win1.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Geonwoo! Great job!",
+          "text": "[cheerful] Way to go, Geonwoo! Great job!",
+          "file": "geonwoo_win2.mp3",
+          "voice": {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "name": "Liam",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Geonwoo is the winner!",
+          "text": "[playful] Hurray! Geonwoo is the winner!",
+          "file": "geonwoo_win3.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Geonwoo! Victory!",
+          "text": "[encouraging] Amazing game, Geonwoo! Victory!",
+          "file": "geonwoo_win4.mp3",
+          "voice": {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "name": "Callum",
+            "gender": "MALE"
+          }
+        }
+      ]
+    },
+    "Hanyul": {
+      "studentName": "Hanyul",
+      "slug": "hanyul",
+      "usedVoiceIds": [
+        "iP95p4xoKVk53GoZ742B",
+        "Z3R5wn05IrDiVCyEkUrK",
+        "bIHbv24MWmeRgasZH58o",
+        "XrExE9yKIg1WjnnlVkGX"
+      ],
+      "usedVoiceNames": [
+        "Chris",
+        "Arabella",
+        "Will",
+        "Matilda"
+      ],
+      "files": [
+        "audio/winners/hanyul_win1.mp3",
+        "audio/winners/hanyul_win2.mp3",
+        "audio/winners/hanyul_win3.mp3",
+        "audio/winners/hanyul_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Hanyul! You win!",
+          "text": "[excited] Congratulations, Hanyul! You win!",
+          "file": "hanyul_win1.mp3",
+          "voice": {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "name": "Chris",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Hanyul! Great job!",
+          "text": "[cheerful] Way to go, Hanyul! Great job!",
+          "file": "hanyul_win2.mp3",
+          "voice": {
+            "id": "Z3R5wn05IrDiVCyEkUrK",
+            "name": "Arabella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Hanyul is the winner!",
+          "text": "[playful] Hurray! Hanyul is the winner!",
+          "file": "hanyul_win3.mp3",
+          "voice": {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "name": "Will",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Hanyul! Victory!",
+          "text": "[encouraging] Amazing game, Hanyul! Victory!",
+          "file": "hanyul_win4.mp3",
+          "voice": {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "name": "Matilda",
+            "gender": "FEMALE"
+          }
+        }
+      ]
+    },
+    "Henry": {
+      "studentName": "Henry",
+      "slug": "henry",
+      "usedVoiceIds": [
+        "EXAVITQu4vr4xnSDxMaL",
+        "cjVigY5qzO86Huf0OWal",
+        "cgSgspJ2msm6clMCkdW9",
+        "nPczCjzI2devNBz1zQrb"
+      ],
+      "usedVoiceNames": [
+        "Sarah",
+        "Eric",
+        "Jessica",
+        "Brian"
+      ],
+      "files": [
+        "audio/winners/henry_win1.mp3",
+        "audio/winners/henry_win2.mp3",
+        "audio/winners/henry_win3.mp3",
+        "audio/winners/henry_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Henry! You win!",
+          "text": "[excited] Congratulations, Henry! You win!",
+          "file": "henry_win1.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Henry! Great job!",
+          "text": "[cheerful] Way to go, Henry! Great job!",
+          "file": "henry_win2.mp3",
+          "voice": {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "name": "Eric",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Henry is the winner!",
+          "text": "[playful] Hurray! Henry is the winner!",
+          "file": "henry_win3.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Henry! Victory!",
+          "text": "[encouraging] Amazing game, Henry! Victory!",
+          "file": "henry_win4.mp3",
+          "voice": {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "name": "Brian",
+            "gender": "MALE"
+          }
+        }
+      ]
+    },
+    "Ihan": {
+      "studentName": "Ihan",
+      "slug": "ihan",
+      "usedVoiceIds": [
+        "N2lVS1w4EtoT3dr4eOWO",
+        "XrExE9yKIg1WjnnlVkGX",
+        "pqHfZKP75CvOlQylNhV4",
+        "FGY2WhTYpPnrIDTdsKH5"
+      ],
+      "usedVoiceNames": [
+        "Callum",
+        "Matilda",
+        "Bill",
+        "Laura"
+      ],
+      "files": [
+        "audio/winners/ihan_win1.mp3",
+        "audio/winners/ihan_win2.mp3",
+        "audio/winners/ihan_win3.mp3",
+        "audio/winners/ihan_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Ihan! You win!",
+          "text": "[excited] Congratulations, Ihan! You win!",
+          "file": "ihan_win1.mp3",
+          "voice": {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "name": "Callum",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Ihan! Great job!",
+          "text": "[cheerful] Way to go, Ihan! Great job!",
+          "file": "ihan_win2.mp3",
+          "voice": {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "name": "Matilda",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Ihan is the winner!",
+          "text": "[playful] Hurray! Ihan is the winner!",
+          "file": "ihan_win3.mp3",
+          "voice": {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "name": "Bill",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Ihan! Victory!",
+          "text": "[encouraging] Amazing game, Ihan! Victory!",
+          "file": "ihan_win4.mp3",
+          "voice": {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "name": "Laura",
+            "gender": "FEMALE"
+          }
+        }
+      ]
+    },
+    "Jinhyeok": {
+      "studentName": "Jinhyeok",
+      "slug": "jinhyeok",
+      "usedVoiceIds": [
+        "cgSgspJ2msm6clMCkdW9",
+        "bIHbv24MWmeRgasZH58o",
+        "hpp4J3VqNfWAUOO0d1Us",
+        "CwhRBWXzGAHq8TQ4Fs17"
+      ],
+      "usedVoiceNames": [
+        "Jessica",
+        "Will",
+        "Bella",
+        "Roger"
+      ],
+      "files": [
+        "audio/winners/jinhyeok_win1.mp3",
+        "audio/winners/jinhyeok_win2.mp3",
+        "audio/winners/jinhyeok_win3.mp3",
+        "audio/winners/jinhyeok_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Jinhyeok! You win!",
+          "text": "[excited] Congratulations, Jinhyeok! You win!",
+          "file": "jinhyeok_win1.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Jinhyeok! Great job!",
+          "text": "[cheerful] Way to go, Jinhyeok! Great job!",
+          "file": "jinhyeok_win2.mp3",
+          "voice": {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "name": "Will",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Jinhyeok is the winner!",
+          "text": "[playful] Hurray! Jinhyeok is the winner!",
+          "file": "jinhyeok_win3.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Jinhyeok! Victory!",
+          "text": "[encouraging] Amazing game, Jinhyeok! Victory!",
+          "file": "jinhyeok_win4.mp3",
+          "voice": {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "name": "Roger",
+            "gender": "MALE"
+          }
+        }
+      ]
+    },
+    "Joe": {
+      "studentName": "Joe",
+      "slug": "joe",
+      "usedVoiceIds": [
+        "nPczCjzI2devNBz1zQrb",
+        "FGY2WhTYpPnrIDTdsKH5",
+        "TX3LPaxmHKxFdv7VOQHJ",
+        "Z3R5wn05IrDiVCyEkUrK"
+      ],
+      "usedVoiceNames": [
+        "Brian",
+        "Laura",
+        "Liam",
+        "Arabella"
+      ],
+      "files": [
+        "audio/winners/joe_win1.mp3",
+        "audio/winners/joe_win2.mp3",
+        "audio/winners/joe_win3.mp3",
+        "audio/winners/joe_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Joe! You win!",
+          "text": "[excited] Congratulations, Joe! You win!",
+          "file": "joe_win1.mp3",
+          "voice": {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "name": "Brian",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Joe! Great job!",
+          "text": "[cheerful] Way to go, Joe! Great job!",
+          "file": "joe_win2.mp3",
+          "voice": {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "name": "Laura",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Joe is the winner!",
+          "text": "[playful] Hurray! Joe is the winner!",
+          "file": "joe_win3.mp3",
+          "voice": {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "name": "Liam",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Joe! Victory!",
+          "text": "[encouraging] Amazing game, Joe! Victory!",
+          "file": "joe_win4.mp3",
+          "voice": {
+            "id": "Z3R5wn05IrDiVCyEkUrK",
+            "name": "Arabella",
+            "gender": "FEMALE"
+          }
+        }
+      ]
+    },
+    "Juni": {
+      "studentName": "Juni",
+      "slug": "juni",
+      "usedVoiceIds": [
+        "hpp4J3VqNfWAUOO0d1Us",
+        "pqHfZKP75CvOlQylNhV4",
+        "EXAVITQu4vr4xnSDxMaL",
+        "iP95p4xoKVk53GoZ742B"
+      ],
+      "usedVoiceNames": [
+        "Bella",
+        "Bill",
+        "Sarah",
+        "Chris"
+      ],
+      "files": [
+        "audio/winners/juni_win1.mp3",
+        "audio/winners/juni_win2.mp3",
+        "audio/winners/juni_win3.mp3",
+        "audio/winners/juni_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Juni! You win!",
+          "text": "[excited] Congratulations, Juni! You win!",
+          "file": "juni_win1.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Juni! Great job!",
+          "text": "[cheerful] Way to go, Juni! Great job!",
+          "file": "juni_win2.mp3",
+          "voice": {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "name": "Bill",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Juni is the winner!",
+          "text": "[playful] Hurray! Juni is the winner!",
+          "file": "juni_win3.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Juni! Victory!",
+          "text": "[encouraging] Amazing game, Juni! Victory!",
+          "file": "juni_win4.mp3",
+          "voice": {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "name": "Chris",
+            "gender": "MALE"
+          }
+        }
+      ]
+    },
+    "Kai": {
+      "studentName": "Kai",
+      "slug": "kai",
+      "usedVoiceIds": [
+        "CwhRBWXzGAHq8TQ4Fs17",
+        "Z3R5wn05IrDiVCyEkUrK",
+        "cjVigY5qzO86Huf0OWal",
+        "XrExE9yKIg1WjnnlVkGX"
+      ],
+      "usedVoiceNames": [
+        "Roger",
+        "Arabella",
+        "Eric",
+        "Matilda"
+      ],
+      "files": [
+        "audio/winners/kai_win1.mp3",
+        "audio/winners/kai_win2.mp3",
+        "audio/winners/kai_win3.mp3",
+        "audio/winners/kai_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Kai! You win!",
+          "text": "[excited] Congratulations, Kai! You win!",
+          "file": "kai_win1.mp3",
+          "voice": {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "name": "Roger",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Kai! Great job!",
+          "text": "[cheerful] Way to go, Kai! Great job!",
+          "file": "kai_win2.mp3",
+          "voice": {
+            "id": "Z3R5wn05IrDiVCyEkUrK",
+            "name": "Arabella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Kai is the winner!",
+          "text": "[playful] Hurray! Kai is the winner!",
+          "file": "kai_win3.mp3",
+          "voice": {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "name": "Eric",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Kai! Victory!",
+          "text": "[encouraging] Amazing game, Kai! Victory!",
+          "file": "kai_win4.mp3",
+          "voice": {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "name": "Matilda",
+            "gender": "FEMALE"
+          }
+        }
+      ]
+    },
+    "Lucas": {
+      "studentName": "Lucas",
+      "slug": "lucas",
+      "usedVoiceIds": [
+        "EXAVITQu4vr4xnSDxMaL",
+        "TX3LPaxmHKxFdv7VOQHJ",
+        "cgSgspJ2msm6clMCkdW9",
+        "N2lVS1w4EtoT3dr4eOWO"
+      ],
+      "usedVoiceNames": [
+        "Sarah",
+        "Liam",
+        "Jessica",
+        "Callum"
+      ],
+      "files": [
+        "audio/winners/lucas_win1.mp3",
+        "audio/winners/lucas_win2.mp3",
+        "audio/winners/lucas_win3.mp3",
+        "audio/winners/lucas_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Lucas! You win!",
+          "text": "[excited] Congratulations, Lucas! You win!",
+          "file": "lucas_win1.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Lucas! Great job!",
+          "text": "[cheerful] Way to go, Lucas! Great job!",
+          "file": "lucas_win2.mp3",
+          "voice": {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "name": "Liam",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Lucas is the winner!",
+          "text": "[playful] Hurray! Lucas is the winner!",
+          "file": "lucas_win3.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Lucas! Victory!",
+          "text": "[encouraging] Amazing game, Lucas! Victory!",
+          "file": "lucas_win4.mp3",
+          "voice": {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "name": "Callum",
+            "gender": "MALE"
+          }
+        }
+      ]
+    },
+    "Luna": {
+      "studentName": "Luna",
+      "slug": "luna",
+      "usedVoiceIds": [
+        "iP95p4xoKVk53GoZ742B",
+        "XrExE9yKIg1WjnnlVkGX",
+        "bIHbv24MWmeRgasZH58o",
+        "FGY2WhTYpPnrIDTdsKH5"
+      ],
+      "usedVoiceNames": [
+        "Chris",
+        "Matilda",
+        "Will",
+        "Laura"
+      ],
+      "files": [
+        "audio/winners/luna_win1.mp3",
+        "audio/winners/luna_win2.mp3",
+        "audio/winners/luna_win3.mp3",
+        "audio/winners/luna_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Luna! You win!",
+          "text": "[excited] Congratulations, Luna! You win!",
+          "file": "luna_win1.mp3",
+          "voice": {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "name": "Chris",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Luna! Great job!",
+          "text": "[cheerful] Way to go, Luna! Great job!",
+          "file": "luna_win2.mp3",
+          "voice": {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "name": "Matilda",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Luna is the winner!",
+          "text": "[playful] Hurray! Luna is the winner!",
+          "file": "luna_win3.mp3",
+          "voice": {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "name": "Will",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Luna! Victory!",
+          "text": "[encouraging] Amazing game, Luna! Victory!",
+          "file": "luna_win4.mp3",
+          "voice": {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "name": "Laura",
+            "gender": "FEMALE"
+          }
+        }
+      ]
+    },
+    "Ronaldo": {
+      "studentName": "Ronaldo",
+      "slug": "ronaldo",
+      "usedVoiceIds": [
+        "cgSgspJ2msm6clMCkdW9",
+        "cjVigY5qzO86Huf0OWal",
+        "hpp4J3VqNfWAUOO0d1Us",
+        "nPczCjzI2devNBz1zQrb"
+      ],
+      "usedVoiceNames": [
+        "Jessica",
+        "Eric",
+        "Bella",
+        "Brian"
+      ],
+      "files": [
+        "audio/winners/ronaldo_win1.mp3",
+        "audio/winners/ronaldo_win2.mp3",
+        "audio/winners/ronaldo_win3.mp3",
+        "audio/winners/ronaldo_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Ronaldo! You win!",
+          "text": "[excited] Congratulations, Ronaldo! You win!",
+          "file": "ronaldo_win1.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Ronaldo! Great job!",
+          "text": "[cheerful] Way to go, Ronaldo! Great job!",
+          "file": "ronaldo_win2.mp3",
+          "voice": {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "name": "Eric",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Ronaldo is the winner!",
+          "text": "[playful] Hurray! Ronaldo is the winner!",
+          "file": "ronaldo_win3.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Ronaldo! Victory!",
+          "text": "[encouraging] Amazing game, Ronaldo! Victory!",
+          "file": "ronaldo_win4.mp3",
+          "voice": {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "name": "Brian",
+            "gender": "MALE"
+          }
+        }
+      ]
+    },
+    "Sarah": {
+      "studentName": "Sarah",
+      "slug": "sarah",
+      "usedVoiceIds": [
+        "N2lVS1w4EtoT3dr4eOWO",
+        "FGY2WhTYpPnrIDTdsKH5",
+        "pqHfZKP75CvOlQylNhV4",
+        "Z3R5wn05IrDiVCyEkUrK"
+      ],
+      "usedVoiceNames": [
+        "Callum",
+        "Laura",
+        "Bill",
+        "Arabella"
+      ],
+      "files": [
+        "audio/winners/sarah_win1.mp3",
+        "audio/winners/sarah_win2.mp3",
+        "audio/winners/sarah_win3.mp3",
+        "audio/winners/sarah_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Sarah! You win!",
+          "text": "[excited] Congratulations, Sarah! You win!",
+          "file": "sarah_win1.mp3",
+          "voice": {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "name": "Callum",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Sarah! Great job!",
+          "text": "[cheerful] Way to go, Sarah! Great job!",
+          "file": "sarah_win2.mp3",
+          "voice": {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "name": "Laura",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Sarah is the winner!",
+          "text": "[playful] Hurray! Sarah is the winner!",
+          "file": "sarah_win3.mp3",
+          "voice": {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "name": "Bill",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Sarah! Victory!",
+          "text": "[encouraging] Amazing game, Sarah! Victory!",
+          "file": "sarah_win4.mp3",
+          "voice": {
+            "id": "Z3R5wn05IrDiVCyEkUrK",
+            "name": "Arabella",
+            "gender": "FEMALE"
+          }
+        }
+      ]
+    },
+    "Seven": {
+      "studentName": "Seven",
+      "slug": "seven",
+      "usedVoiceIds": [
+        "hpp4J3VqNfWAUOO0d1Us",
+        "bIHbv24MWmeRgasZH58o",
+        "EXAVITQu4vr4xnSDxMaL",
+        "CwhRBWXzGAHq8TQ4Fs17"
+      ],
+      "usedVoiceNames": [
+        "Bella",
+        "Will",
+        "Sarah",
+        "Roger"
+      ],
+      "files": [
+        "audio/winners/seven_win1.mp3",
+        "audio/winners/seven_win2.mp3",
+        "audio/winners/seven_win3.mp3",
+        "audio/winners/seven_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Seven! You win!",
+          "text": "[excited] Congratulations, Seven! You win!",
+          "file": "seven_win1.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Seven! Great job!",
+          "text": "[cheerful] Way to go, Seven! Great job!",
+          "file": "seven_win2.mp3",
+          "voice": {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "name": "Will",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Seven is the winner!",
+          "text": "[playful] Hurray! Seven is the winner!",
+          "file": "seven_win3.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Seven! Victory!",
+          "text": "[encouraging] Amazing game, Seven! Victory!",
+          "file": "seven_win4.mp3",
+          "voice": {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "name": "Roger",
+            "gender": "MALE"
+          }
+        }
+      ]
+    },
+    "Sia": {
+      "studentName": "Sia",
+      "slug": "sia",
+      "usedVoiceIds": [
+        "nPczCjzI2devNBz1zQrb",
+        "Z3R5wn05IrDiVCyEkUrK",
+        "TX3LPaxmHKxFdv7VOQHJ",
+        "XrExE9yKIg1WjnnlVkGX"
+      ],
+      "usedVoiceNames": [
+        "Brian",
+        "Arabella",
+        "Liam",
+        "Matilda"
+      ],
+      "files": [
+        "audio/winners/sia_win1.mp3",
+        "audio/winners/sia_win2.mp3",
+        "audio/winners/sia_win3.mp3",
+        "audio/winners/sia_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Sia! You win!",
+          "text": "[excited] Congratulations, Sia! You win!",
+          "file": "sia_win1.mp3",
+          "voice": {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "name": "Brian",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Sia! Great job!",
+          "text": "[cheerful] Way to go, Sia! Great job!",
+          "file": "sia_win2.mp3",
+          "voice": {
+            "id": "Z3R5wn05IrDiVCyEkUrK",
+            "name": "Arabella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Sia is the winner!",
+          "text": "[playful] Hurray! Sia is the winner!",
+          "file": "sia_win3.mp3",
+          "voice": {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "name": "Liam",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Sia! Victory!",
+          "text": "[encouraging] Amazing game, Sia! Victory!",
+          "file": "sia_win4.mp3",
+          "voice": {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "name": "Matilda",
+            "gender": "FEMALE"
+          }
+        }
+      ]
+    },
+    "Siwoo": {
+      "studentName": "Siwoo",
+      "slug": "siwoo",
+      "usedVoiceIds": [
+        "EXAVITQu4vr4xnSDxMaL",
+        "pqHfZKP75CvOlQylNhV4",
+        "cgSgspJ2msm6clMCkdW9",
+        "iP95p4xoKVk53GoZ742B"
+      ],
+      "usedVoiceNames": [
+        "Sarah",
+        "Bill",
+        "Jessica",
+        "Chris"
+      ],
+      "files": [
+        "audio/winners/siwoo_win1.mp3",
+        "audio/winners/siwoo_win2.mp3",
+        "audio/winners/siwoo_win3.mp3",
+        "audio/winners/siwoo_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Siwoo! You win!",
+          "text": "[excited] Congratulations, Siwoo! You win!",
+          "file": "siwoo_win1.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Siwoo! Great job!",
+          "text": "[cheerful] Way to go, Siwoo! Great job!",
+          "file": "siwoo_win2.mp3",
+          "voice": {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "name": "Bill",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Siwoo is the winner!",
+          "text": "[playful] Hurray! Siwoo is the winner!",
+          "file": "siwoo_win3.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Siwoo! Victory!",
+          "text": "[encouraging] Amazing game, Siwoo! Victory!",
+          "file": "siwoo_win4.mp3",
+          "voice": {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "name": "Chris",
+            "gender": "MALE"
+          }
+        }
+      ]
+    },
+    "Siyoon": {
+      "studentName": "Siyoon",
+      "slug": "siyoon",
+      "usedVoiceIds": [
+        "CwhRBWXzGAHq8TQ4Fs17",
+        "XrExE9yKIg1WjnnlVkGX",
+        "cjVigY5qzO86Huf0OWal",
+        "FGY2WhTYpPnrIDTdsKH5"
+      ],
+      "usedVoiceNames": [
+        "Roger",
+        "Matilda",
+        "Eric",
+        "Laura"
+      ],
+      "files": [
+        "audio/winners/siyoon_win1.mp3",
+        "audio/winners/siyoon_win2.mp3",
+        "audio/winners/siyoon_win3.mp3",
+        "audio/winners/siyoon_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Siyoon! You win!",
+          "text": "[excited] Congratulations, Siyoon! You win!",
+          "file": "siyoon_win1.mp3",
+          "voice": {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "name": "Roger",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Siyoon! Great job!",
+          "text": "[cheerful] Way to go, Siyoon! Great job!",
+          "file": "siyoon_win2.mp3",
+          "voice": {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "name": "Matilda",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Siyoon is the winner!",
+          "text": "[playful] Hurray! Siyoon is the winner!",
+          "file": "siyoon_win3.mp3",
+          "voice": {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "name": "Eric",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Siyoon! Victory!",
+          "text": "[encouraging] Amazing game, Siyoon! Victory!",
+          "file": "siyoon_win4.mp3",
+          "voice": {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "name": "Laura",
+            "gender": "FEMALE"
+          }
+        }
+      ]
+    },
+    "Soye": {
+      "studentName": "Soye",
+      "slug": "soye",
+      "usedVoiceIds": [
+        "cgSgspJ2msm6clMCkdW9",
+        "TX3LPaxmHKxFdv7VOQHJ",
+        "hpp4J3VqNfWAUOO0d1Us",
+        "N2lVS1w4EtoT3dr4eOWO"
+      ],
+      "usedVoiceNames": [
+        "Jessica",
+        "Liam",
+        "Bella",
+        "Callum"
+      ],
+      "files": [
+        "audio/winners/soye_win1.mp3",
+        "audio/winners/soye_win2.mp3",
+        "audio/winners/soye_win3.mp3",
+        "audio/winners/soye_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Soye! You win!",
+          "text": "[excited] Congratulations, Soye! You win!",
+          "file": "soye_win1.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Soye! Great job!",
+          "text": "[cheerful] Way to go, Soye! Great job!",
+          "file": "soye_win2.mp3",
+          "voice": {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "name": "Liam",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Soye is the winner!",
+          "text": "[playful] Hurray! Soye is the winner!",
+          "file": "soye_win3.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Soye! Victory!",
+          "text": "[encouraging] Amazing game, Soye! Victory!",
+          "file": "soye_win4.mp3",
+          "voice": {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "name": "Callum",
+            "gender": "MALE"
+          }
+        }
+      ]
+    },
+    "Teacher": {
+      "studentName": "Teacher",
+      "slug": "teacher",
+      "usedVoiceIds": [
+        "iP95p4xoKVk53GoZ742B",
+        "FGY2WhTYpPnrIDTdsKH5",
+        "bIHbv24MWmeRgasZH58o",
+        "Z3R5wn05IrDiVCyEkUrK"
+      ],
+      "usedVoiceNames": [
+        "Chris",
+        "Laura",
+        "Will",
+        "Arabella"
+      ],
+      "files": [
+        "audio/winners/teacher_win1.mp3",
+        "audio/winners/teacher_win2.mp3",
+        "audio/winners/teacher_win3.mp3",
+        "audio/winners/teacher_win4.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Congratulations, Teacher! You win!",
+          "text": "[excited] Congratulations, Teacher! You win!",
+          "file": "teacher_win1.mp3",
+          "voice": {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "name": "Chris",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Way to go, Teacher! Great job!",
+          "text": "[cheerful] Way to go, Teacher! Great job!",
+          "file": "teacher_win2.mp3",
+          "voice": {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "name": "Laura",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Hurray! Teacher is the winner!",
+          "text": "[playful] Hurray! Teacher is the winner!",
+          "file": "teacher_win3.mp3",
+          "voice": {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "name": "Will",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Amazing game, Teacher! Victory!",
+          "text": "[encouraging] Amazing game, Teacher! Victory!",
+          "file": "teacher_win4.mp3",
+          "voice": {
+            "id": "Z3R5wn05IrDiVCyEkUrK",
+            "name": "Arabella",
+            "gender": "FEMALE"
+          }
+        }
+      ]
+    }
+  },
+  "tie": [
+    {
+      "version": 1,
+      "style": "excited",
+      "tag": "excited",
+      "phrase": "It's a tie! Great job, everyone!",
+      "text": "[excited] It's a tie! Great job, everyone!",
+      "file": "tie_v1.mp3",
+      "path": "audio/winners/tie_v1.mp3",
+      "voice": {
+        "id": "cgSgspJ2msm6clMCkdW9",
+        "name": "Jessica",
+        "gender": "FEMALE"
+      }
+    },
+    {
+      "version": 2,
+      "style": "excited",
+      "tag": "excited",
+      "phrase": "It's a tie! Great job, everyone!",
+      "text": "[excited] It's a tie! Great job, everyone!",
+      "file": "tie_v2.mp3",
+      "path": "audio/winners/tie_v2.mp3",
+      "voice": {
+        "id": "TX3LPaxmHKxFdv7VOQHJ",
+        "name": "Liam",
+        "gender": "MALE"
+      }
+    },
+    {
+      "version": 3,
+      "style": "cheerful",
+      "tag": "cheerful",
+      "phrase": "What a close game! It's a draw!",
+      "text": "[cheerful] What a close game! It's a draw!",
+      "file": "tie_v3.mp3",
+      "path": "audio/winners/tie_v3.mp3",
+      "voice": {
+        "id": "FGY2WhTYpPnrIDTdsKH5",
+        "name": "Laura",
+        "gender": "FEMALE"
+      }
+    },
+    {
+      "version": 4,
+      "style": "cheerful",
+      "tag": "cheerful",
+      "phrase": "What a close game! It's a draw!",
+      "text": "[cheerful] What a close game! It's a draw!",
+      "file": "tie_v4.mp3",
+      "path": "audio/winners/tie_v4.mp3",
+      "voice": {
+        "id": "iP95p4xoKVk53GoZ742B",
+        "name": "Chris",
+        "gender": "MALE"
+      }
+    },
+    {
+      "version": 5,
+      "style": "playful",
+      "tag": "playful",
+      "phrase": "A tie game! Everyone's a winner!",
+      "text": "[playful] A tie game! Everyone's a winner!",
+      "file": "tie_v5.mp3",
+      "path": "audio/winners/tie_v5.mp3",
+      "voice": {
+        "id": "hpp4J3VqNfWAUOO0d1Us",
+        "name": "Bella",
+        "gender": "FEMALE"
+      }
+    },
+    {
+      "version": 6,
+      "style": "playful",
+      "tag": "playful",
+      "phrase": "A tie game! Everyone's a winner!",
+      "text": "[playful] A tie game! Everyone's a winner!",
+      "file": "tie_v6.mp3",
+      "path": "audio/winners/tie_v6.mp3",
+      "voice": {
+        "id": "cjVigY5qzO86Huf0OWal",
+        "name": "Eric",
+        "gender": "MALE"
+      }
+    },
+    {
+      "version": 7,
+      "style": "encouraging",
+      "tag": "encouraging",
+      "phrase": "Tied at the top! Awesome teamwork!",
+      "text": "[encouraging] Tied at the top! Awesome teamwork!",
+      "file": "tie_v7.mp3",
+      "path": "audio/winners/tie_v7.mp3",
+      "voice": {
+        "id": "Z3R5wn05IrDiVCyEkUrK",
+        "name": "Arabella",
+        "gender": "FEMALE"
+      }
+    },
+    {
+      "version": 8,
+      "style": "encouraging",
+      "tag": "encouraging",
+      "phrase": "Tied at the top! Awesome teamwork!",
+      "text": "[encouraging] Tied at the top! Awesome teamwork!",
+      "file": "tie_v8.mp3",
+      "path": "audio/winners/tie_v8.mp3",
+      "voice": {
+        "id": "N2lVS1w4EtoT3dr4eOWO",
+        "name": "Callum",
+        "gender": "MALE"
+      }
+    },
+    {
+      "version": 9,
+      "style": "friendly",
+      "tag": "friendly",
+      "phrase": "It's a draw! Well played, everybody!",
+      "text": "[friendly] It's a draw! Well played, everybody!",
+      "file": "tie_v9.mp3",
+      "path": "audio/winners/tie_v9.mp3",
+      "voice": {
+        "id": "EXAVITQu4vr4xnSDxMaL",
+        "name": "Sarah",
+        "gender": "FEMALE"
+      }
+    },
+    {
+      "version": 10,
+      "style": "friendly",
+      "tag": "friendly",
+      "phrase": "It's a draw! Well played, everybody!",
+      "text": "[friendly] It's a draw! Well played, everybody!",
+      "file": "tie_v10.mp3",
+      "path": "audio/winners/tie_v10.mp3",
+      "voice": {
+        "id": "SAz9YHcvj6GT2YYXdXww",
+        "name": "River",
+        "gender": "NEUTRAL"
+      }
+    }
+  ]
+}

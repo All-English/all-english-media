@@ -1,7 +1,7 @@
 {
-  "updatedAt": 1795097385507,
-  "updatedAtISO": "2026-11-19T14:09:45.507Z",
-  "totalStudents": 25,
+  "updatedAt": 1797258739785,
+  "updatedAtISO": "2026-12-14T14:32:19.785Z",
+  "totalStudents": 26,
   "students": {
     "Asher": {
       "studentName": "Asher",
@@ -12,7 +12,11 @@
         "FGY2WhTYpPnrIDTdsKH5",
         "nPczCjzI2devNBz1zQrb",
         "Z3R5wn05IrDiVCyEkUrK",
-        "iP95p4xoKVk53GoZ742B"
+        "iP95p4xoKVk53GoZ742B",
+        "EXAVITQu4vr4xnSDxMaL",
+        "pqHfZKP75CvOlQylNhV4",
+        "XrExE9yKIg1WjnnlVkGX",
+        "bIHbv24MWmeRgasZH58o"
       ],
       "usedVoiceNames": [
         "Jessica",
@@ -20,14 +24,22 @@
         "Laura",
         "Brian",
         "Arabella",
-        "Chris"
+        "Chris",
+        "Sarah",
+        "Bill",
+        "Matilda",
+        "Will"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Asher's turn!",
@@ -35,7 +47,11 @@
         "Your turn, Asher!",
         "You're up, Asher!",
         "Ready, Asher? It's your turn!",
-        "Go for it, Asher!"
+        "Go for it, Asher!",
+        "Next up, Asher!",
+        "Step right up, Asher!",
+        "Let's go, Asher!",
+        "Over to you, Asher!"
       ],
       "files": [
         "audio/players/asher_v1.mp3",
@@ -43,7 +59,11 @@
         "audio/players/asher_v3.mp3",
         "audio/players/asher_v4.mp3",
         "audio/players/asher_v5.mp3",
-        "audio/players/asher_v6.mp3"
+        "audio/players/asher_v6.mp3",
+        "audio/players/asher_v7.mp3",
+        "audio/players/asher_v8.mp3",
+        "audio/players/asher_v9.mp3",
+        "audio/players/asher_v10.mp3"
       ],
       "variations": [
         {
@@ -123,6 +143,58 @@
             "name": "Chris",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Asher!",
+          "text": "[excited] Next up, Asher!",
+          "file": "asher_v7.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Asher!",
+          "text": "[cheerful] Step right up, Asher!",
+          "file": "asher_v8.mp3",
+          "voice": {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "name": "Bill",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Asher!",
+          "text": "[playful] Let's go, Asher!",
+          "file": "asher_v9.mp3",
+          "voice": {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "name": "Matilda",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Asher!",
+          "text": "[friendly] Over to you, Asher!",
+          "file": "asher_v10.mp3",
+          "voice": {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "name": "Will",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -135,7 +207,11 @@
         "cjVigY5qzO86Huf0OWal",
         "cgSgspJ2msm6clMCkdW9",
         "EXAVITQu4vr4xnSDxMaL",
-        "N2lVS1w4EtoT3dr4eOWO"
+        "N2lVS1w4EtoT3dr4eOWO",
+        "XrExE9yKIg1WjnnlVkGX",
+        "CwhRBWXzGAHq8TQ4Fs17",
+        "hpp4J3VqNfWAUOO0d1Us",
+        "pqHfZKP75CvOlQylNhV4"
       ],
       "usedVoiceNames": [
         "Chris",
@@ -143,14 +219,22 @@
         "Eric",
         "Jessica",
         "Sarah",
-        "Callum"
+        "Callum",
+        "Matilda",
+        "Roger",
+        "Bella",
+        "Bill"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Chaeyeon's turn!",
@@ -158,7 +242,11 @@
         "Your turn, Chaeyeon!",
         "You're up, Chaeyeon!",
         "Ready, Chaeyeon? It's your turn!",
-        "Go for it, Chaeyeon!"
+        "Go for it, Chaeyeon!",
+        "Next up, Chaeyeon!",
+        "Step right up, Chaeyeon!",
+        "Let's go, Chaeyeon!",
+        "Over to you, Chaeyeon!"
       ],
       "files": [
         "audio/players/chaeyeon_v1.mp3",
@@ -166,7 +254,11 @@
         "audio/players/chaeyeon_v3.mp3",
         "audio/players/chaeyeon_v4.mp3",
         "audio/players/chaeyeon_v5.mp3",
-        "audio/players/chaeyeon_v6.mp3"
+        "audio/players/chaeyeon_v6.mp3",
+        "audio/players/chaeyeon_v7.mp3",
+        "audio/players/chaeyeon_v8.mp3",
+        "audio/players/chaeyeon_v9.mp3",
+        "audio/players/chaeyeon_v10.mp3"
       ],
       "variations": [
         {
@@ -246,6 +338,58 @@
             "name": "Callum",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Chaeyeon!",
+          "text": "[excited] Next up, Chaeyeon!",
+          "file": "chaeyeon_v7.mp3",
+          "voice": {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "name": "Matilda",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Chaeyeon!",
+          "text": "[cheerful] Step right up, Chaeyeon!",
+          "file": "chaeyeon_v8.mp3",
+          "voice": {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "name": "Roger",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Chaeyeon!",
+          "text": "[playful] Let's go, Chaeyeon!",
+          "file": "chaeyeon_v9.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Chaeyeon!",
+          "text": "[friendly] Over to you, Chaeyeon!",
+          "file": "chaeyeon_v10.mp3",
+          "voice": {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "name": "Bill",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -258,7 +402,11 @@
         "Z3R5wn05IrDiVCyEkUrK",
         "CwhRBWXzGAHq8TQ4Fs17",
         "XrExE9yKIg1WjnnlVkGX",
-        "N2lVS1w4EtoT3dr4eOWO"
+        "N2lVS1w4EtoT3dr4eOWO",
+        "cgSgspJ2msm6clMCkdW9",
+        "TX3LPaxmHKxFdv7VOQHJ",
+        "EXAVITQu4vr4xnSDxMaL",
+        "iP95p4xoKVk53GoZ742B"
       ],
       "usedVoiceNames": [
         "Bella",
@@ -266,14 +414,22 @@
         "Arabella",
         "Roger",
         "Matilda",
-        "Callum"
+        "Callum",
+        "Jessica",
+        "Liam",
+        "Sarah",
+        "Chris"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Chanha's turn!",
@@ -281,7 +437,11 @@
         "Your turn, Chanha!",
         "You're up, Chanha!",
         "Ready, Chanha? It's your turn!",
-        "Go for it, Chanha!"
+        "Go for it, Chanha!",
+        "Next up, Chanha!",
+        "Step right up, Chanha!",
+        "Let's go, Chanha!",
+        "Over to you, Chanha!"
       ],
       "files": [
         "audio/players/chanha_v1.mp3",
@@ -289,7 +449,11 @@
         "audio/players/chanha_v3.mp3",
         "audio/players/chanha_v4.mp3",
         "audio/players/chanha_v5.mp3",
-        "audio/players/chanha_v6.mp3"
+        "audio/players/chanha_v6.mp3",
+        "audio/players/chanha_v7.mp3",
+        "audio/players/chanha_v8.mp3",
+        "audio/players/chanha_v9.mp3",
+        "audio/players/chanha_v10.mp3"
       ],
       "variations": [
         {
@@ -369,6 +533,253 @@
             "name": "Callum",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Chanha!",
+          "text": "[excited] Next up, Chanha!",
+          "file": "chanha_v7.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Chanha!",
+          "text": "[cheerful] Step right up, Chanha!",
+          "file": "chanha_v8.mp3",
+          "voice": {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "name": "Liam",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Chanha!",
+          "text": "[playful] Let's go, Chanha!",
+          "file": "chanha_v9.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Chanha!",
+          "text": "[friendly] Over to you, Chanha!",
+          "file": "chanha_v10.mp3",
+          "voice": {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "name": "Chris",
+            "gender": "MALE"
+          }
+        }
+      ]
+    },
+    "Daniel": {
+      "studentName": "Daniel",
+      "slug": "daniel",
+      "usedVoiceIds": [
+        "N2lVS1w4EtoT3dr4eOWO",
+        "Z3R5wn05IrDiVCyEkUrK",
+        "bIHbv24MWmeRgasZH58o",
+        "hpp4J3VqNfWAUOO0d1Us",
+        "cgSgspJ2msm6clMCkdW9",
+        "nPczCjzI2devNBz1zQrb",
+        "EXAVITQu4vr4xnSDxMaL",
+        "iP95p4xoKVk53GoZ742B",
+        "FGY2WhTYpPnrIDTdsKH5",
+        "cjVigY5qzO86Huf0OWal"
+      ],
+      "usedVoiceNames": [
+        "Callum",
+        "Arabella",
+        "Will",
+        "Bella",
+        "Jessica",
+        "Brian",
+        "Sarah",
+        "Chris",
+        "Laura",
+        "Eric"
+      ],
+      "usedTags": [
+        "friendly",
+        "excited",
+        "playful",
+        "cheerful",
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
+      ],
+      "usedPhrases": [
+        "Daniel's turn!",
+        "It's Daniel's turn!",
+        "Your turn, Daniel!",
+        "You're up, Daniel!",
+        "Ready, Daniel? It's your turn!",
+        "Go for it, Daniel!",
+        "Next up, Daniel!",
+        "Step right up, Daniel!",
+        "Let's go, Daniel!",
+        "Over to you, Daniel!"
+      ],
+      "files": [
+        "audio/players/daniel_v1.mp3",
+        "audio/players/daniel_v2.mp3",
+        "audio/players/daniel_v3.mp3",
+        "audio/players/daniel_v4.mp3",
+        "audio/players/daniel_v5.mp3",
+        "audio/players/daniel_v6.mp3",
+        "audio/players/daniel_v7.mp3",
+        "audio/players/daniel_v8.mp3",
+        "audio/players/daniel_v9.mp3",
+        "audio/players/daniel_v10.mp3"
+      ],
+      "variations": [
+        {
+          "version": 1,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Daniel's turn!",
+          "text": "[friendly] Daniel's turn!",
+          "file": "daniel_v1.mp3",
+          "voice": {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "name": "Callum",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 2,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "It's Daniel's turn!",
+          "text": "[excited] It's Daniel's turn!",
+          "file": "daniel_v2.mp3",
+          "voice": {
+            "id": "Z3R5wn05IrDiVCyEkUrK",
+            "name": "Arabella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 3,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Your turn, Daniel!",
+          "text": "[playful] Your turn, Daniel!",
+          "file": "daniel_v3.mp3",
+          "voice": {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "name": "Will",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 4,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "You're up, Daniel!",
+          "text": "[cheerful] You're up, Daniel!",
+          "file": "daniel_v4.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 5,
+          "style": "natural",
+          "tag": null,
+          "phrase": "Ready, Daniel? It's your turn!",
+          "text": "Ready, Daniel? It's your turn!",
+          "file": "daniel_v5.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 6,
+          "style": "encouraging",
+          "tag": "encouraging",
+          "phrase": "Go for it, Daniel!",
+          "text": "[encouraging] Go for it, Daniel!",
+          "file": "daniel_v6.mp3",
+          "voice": {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "name": "Brian",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Daniel!",
+          "text": "[excited] Next up, Daniel!",
+          "file": "daniel_v7.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Daniel!",
+          "text": "[cheerful] Step right up, Daniel!",
+          "file": "daniel_v8.mp3",
+          "voice": {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "name": "Chris",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Daniel!",
+          "text": "[playful] Let's go, Daniel!",
+          "file": "daniel_v9.mp3",
+          "voice": {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "name": "Laura",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Daniel!",
+          "text": "[friendly] Over to you, Daniel!",
+          "file": "daniel_v10.mp3",
+          "voice": {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "name": "Eric",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -381,7 +792,11 @@
         "bIHbv24MWmeRgasZH58o",
         "hpp4J3VqNfWAUOO0d1Us",
         "cgSgspJ2msm6clMCkdW9",
-        "nPczCjzI2devNBz1zQrb"
+        "nPczCjzI2devNBz1zQrb",
+        "XrExE9yKIg1WjnnlVkGX",
+        "cjVigY5qzO86Huf0OWal",
+        "EXAVITQu4vr4xnSDxMaL",
+        "pqHfZKP75CvOlQylNhV4"
       ],
       "usedVoiceNames": [
         "Callum",
@@ -389,14 +804,22 @@
         "Will",
         "Bella",
         "Jessica",
-        "Brian"
+        "Brian",
+        "Matilda",
+        "Eric",
+        "Sarah",
+        "Bill"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Danny's turn!",
@@ -404,7 +827,11 @@
         "Your turn, Danny!",
         "You're up, Danny!",
         "Ready, Danny? It's your turn!",
-        "Go for it, Danny!"
+        "Go for it, Danny!",
+        "Next up, Danny!",
+        "Step right up, Danny!",
+        "Let's go, Danny!",
+        "Over to you, Danny!"
       ],
       "files": [
         "audio/players/danny_v1.mp3",
@@ -412,7 +839,11 @@
         "audio/players/danny_v3.mp3",
         "audio/players/danny_v4.mp3",
         "audio/players/danny_v5.mp3",
-        "audio/players/danny_v6.mp3"
+        "audio/players/danny_v6.mp3",
+        "audio/players/danny_v7.mp3",
+        "audio/players/danny_v8.mp3",
+        "audio/players/danny_v9.mp3",
+        "audio/players/danny_v10.mp3"
       ],
       "variations": [
         {
@@ -492,6 +923,58 @@
             "name": "Brian",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Danny!",
+          "text": "[excited] Next up, Danny!",
+          "file": "danny_v7.mp3",
+          "voice": {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "name": "Matilda",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Danny!",
+          "text": "[cheerful] Step right up, Danny!",
+          "file": "danny_v8.mp3",
+          "voice": {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "name": "Eric",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Danny!",
+          "text": "[playful] Let's go, Danny!",
+          "file": "danny_v9.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Danny!",
+          "text": "[friendly] Over to you, Danny!",
+          "file": "danny_v10.mp3",
+          "voice": {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "name": "Bill",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -504,7 +987,11 @@
         "XrExE9yKIg1WjnnlVkGX",
         "iP95p4xoKVk53GoZ742B",
         "FGY2WhTYpPnrIDTdsKH5",
-        "pqHfZKP75CvOlQylNhV4"
+        "pqHfZKP75CvOlQylNhV4",
+        "cgSgspJ2msm6clMCkdW9",
+        "nPczCjzI2devNBz1zQrb",
+        "hpp4J3VqNfWAUOO0d1Us",
+        "CwhRBWXzGAHq8TQ4Fs17"
       ],
       "usedVoiceNames": [
         "Sarah",
@@ -512,14 +999,22 @@
         "Matilda",
         "Chris",
         "Laura",
-        "Bill"
+        "Bill",
+        "Jessica",
+        "Brian",
+        "Bella",
+        "Roger"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Doyoon's turn!",
@@ -527,7 +1022,11 @@
         "Your turn, Doyoon!",
         "You're up, Doyoon!",
         "Ready, Doyoon? It's your turn!",
-        "Go for it, Doyoon!"
+        "Go for it, Doyoon!",
+        "Next up, Doyoon!",
+        "Step right up, Doyoon!",
+        "Let's go, Doyoon!",
+        "Over to you, Doyoon!"
       ],
       "files": [
         "audio/players/doyoon_v1.mp3",
@@ -535,7 +1034,11 @@
         "audio/players/doyoon_v3.mp3",
         "audio/players/doyoon_v4.mp3",
         "audio/players/doyoon_v5.mp3",
-        "audio/players/doyoon_v6.mp3"
+        "audio/players/doyoon_v6.mp3",
+        "audio/players/doyoon_v7.mp3",
+        "audio/players/doyoon_v8.mp3",
+        "audio/players/doyoon_v9.mp3",
+        "audio/players/doyoon_v10.mp3"
       ],
       "variations": [
         {
@@ -615,6 +1118,58 @@
             "name": "Bill",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Doyoon!",
+          "text": "[excited] Next up, Doyoon!",
+          "file": "doyoon_v7.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Doyoon!",
+          "text": "[cheerful] Step right up, Doyoon!",
+          "file": "doyoon_v8.mp3",
+          "voice": {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "name": "Brian",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Doyoon!",
+          "text": "[playful] Let's go, Doyoon!",
+          "file": "doyoon_v9.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Doyoon!",
+          "text": "[friendly] Over to you, Doyoon!",
+          "file": "doyoon_v10.mp3",
+          "voice": {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "name": "Roger",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -627,7 +1182,11 @@
         "iP95p4xoKVk53GoZ742B",
         "EXAVITQu4vr4xnSDxMaL",
         "hpp4J3VqNfWAUOO0d1Us",
-        "CwhRBWXzGAHq8TQ4Fs17"
+        "CwhRBWXzGAHq8TQ4Fs17",
+        "FGY2WhTYpPnrIDTdsKH5",
+        "pqHfZKP75CvOlQylNhV4",
+        "Z3R5wn05IrDiVCyEkUrK",
+        "cjVigY5qzO86Huf0OWal"
       ],
       "usedVoiceNames": [
         "Liam",
@@ -635,14 +1194,22 @@
         "Chris",
         "Sarah",
         "Bella",
-        "Roger"
+        "Roger",
+        "Laura",
+        "Bill",
+        "Arabella",
+        "Eric"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Felix's turn!",
@@ -650,7 +1217,11 @@
         "Your turn, Felix!",
         "You're up, Felix!",
         "Ready, Felix? It's your turn!",
-        "Go for it, Felix!"
+        "Go for it, Felix!",
+        "Next up, Felix!",
+        "Step right up, Felix!",
+        "Let's go, Felix!",
+        "Over to you, Felix!"
       ],
       "files": [
         "audio/players/felix_v1.mp3",
@@ -658,7 +1229,11 @@
         "audio/players/felix_v3.mp3",
         "audio/players/felix_v4.mp3",
         "audio/players/felix_v5.mp3",
-        "audio/players/felix_v6.mp3"
+        "audio/players/felix_v6.mp3",
+        "audio/players/felix_v7.mp3",
+        "audio/players/felix_v8.mp3",
+        "audio/players/felix_v9.mp3",
+        "audio/players/felix_v10.mp3"
       ],
       "variations": [
         {
@@ -738,6 +1313,58 @@
             "name": "Roger",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Felix!",
+          "text": "[excited] Next up, Felix!",
+          "file": "felix_v7.mp3",
+          "voice": {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "name": "Laura",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Felix!",
+          "text": "[cheerful] Step right up, Felix!",
+          "file": "felix_v8.mp3",
+          "voice": {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "name": "Bill",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Felix!",
+          "text": "[playful] Let's go, Felix!",
+          "file": "felix_v9.mp3",
+          "voice": {
+            "id": "Z3R5wn05IrDiVCyEkUrK",
+            "name": "Arabella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Felix!",
+          "text": "[friendly] Over to you, Felix!",
+          "file": "felix_v10.mp3",
+          "voice": {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "name": "Eric",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -750,7 +1377,11 @@
         "FGY2WhTYpPnrIDTdsKH5",
         "bIHbv24MWmeRgasZH58o",
         "XrExE9yKIg1WjnnlVkGX",
-        "TX3LPaxmHKxFdv7VOQHJ"
+        "TX3LPaxmHKxFdv7VOQHJ",
+        "EXAVITQu4vr4xnSDxMaL",
+        "cjVigY5qzO86Huf0OWal",
+        "hpp4J3VqNfWAUOO0d1Us",
+        "nPczCjzI2devNBz1zQrb"
       ],
       "usedVoiceNames": [
         "Jessica",
@@ -758,14 +1389,22 @@
         "Laura",
         "Will",
         "Matilda",
-        "Liam"
+        "Liam",
+        "Sarah",
+        "Eric",
+        "Bella",
+        "Brian"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Gaon's turn!",
@@ -773,7 +1412,11 @@
         "Your turn, Gaon!",
         "You're up, Gaon!",
         "Ready, Gaon? It's your turn!",
-        "Go for it, Gaon!"
+        "Go for it, Gaon!",
+        "Next up, Gaon!",
+        "Step right up, Gaon!",
+        "Let's go, Gaon!",
+        "Over to you, Gaon!"
       ],
       "files": [
         "audio/players/gaon_v1.mp3",
@@ -781,7 +1424,11 @@
         "audio/players/gaon_v3.mp3",
         "audio/players/gaon_v4.mp3",
         "audio/players/gaon_v5.mp3",
-        "audio/players/gaon_v6.mp3"
+        "audio/players/gaon_v6.mp3",
+        "audio/players/gaon_v7.mp3",
+        "audio/players/gaon_v8.mp3",
+        "audio/players/gaon_v9.mp3",
+        "audio/players/gaon_v10.mp3"
       ],
       "variations": [
         {
@@ -861,6 +1508,58 @@
             "name": "Liam",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Gaon!",
+          "text": "[excited] Next up, Gaon!",
+          "file": "gaon_v7.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Gaon!",
+          "text": "[cheerful] Step right up, Gaon!",
+          "file": "gaon_v8.mp3",
+          "voice": {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "name": "Eric",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Gaon!",
+          "text": "[playful] Let's go, Gaon!",
+          "file": "gaon_v9.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Gaon!",
+          "text": "[friendly] Over to you, Gaon!",
+          "file": "gaon_v10.mp3",
+          "voice": {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "name": "Brian",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -873,7 +1572,11 @@
         "N2lVS1w4EtoT3dr4eOWO",
         "hpp4J3VqNfWAUOO0d1Us",
         "cgSgspJ2msm6clMCkdW9",
-        "iP95p4xoKVk53GoZ742B"
+        "iP95p4xoKVk53GoZ742B",
+        "Z3R5wn05IrDiVCyEkUrK",
+        "bIHbv24MWmeRgasZH58o",
+        "XrExE9yKIg1WjnnlVkGX",
+        "pqHfZKP75CvOlQylNhV4"
       ],
       "usedVoiceNames": [
         "Eric",
@@ -881,14 +1584,22 @@
         "Callum",
         "Bella",
         "Jessica",
-        "Chris"
+        "Chris",
+        "Arabella",
+        "Will",
+        "Matilda",
+        "Bill"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Geonwoo's turn!",
@@ -896,7 +1607,11 @@
         "Your turn, Geonwoo!",
         "You're up, Geonwoo!",
         "Ready, Geonwoo? It's your turn!",
-        "Go for it, Geonwoo!"
+        "Go for it, Geonwoo!",
+        "Next up, Geonwoo!",
+        "Step right up, Geonwoo!",
+        "Let's go, Geonwoo!",
+        "Over to you, Geonwoo!"
       ],
       "files": [
         "audio/players/geonwoo_v1.mp3",
@@ -904,7 +1619,11 @@
         "audio/players/geonwoo_v3.mp3",
         "audio/players/geonwoo_v4.mp3",
         "audio/players/geonwoo_v5.mp3",
-        "audio/players/geonwoo_v6.mp3"
+        "audio/players/geonwoo_v6.mp3",
+        "audio/players/geonwoo_v7.mp3",
+        "audio/players/geonwoo_v8.mp3",
+        "audio/players/geonwoo_v9.mp3",
+        "audio/players/geonwoo_v10.mp3"
       ],
       "variations": [
         {
@@ -984,6 +1703,58 @@
             "name": "Chris",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Geonwoo!",
+          "text": "[excited] Next up, Geonwoo!",
+          "file": "geonwoo_v7.mp3",
+          "voice": {
+            "id": "Z3R5wn05IrDiVCyEkUrK",
+            "name": "Arabella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Geonwoo!",
+          "text": "[cheerful] Step right up, Geonwoo!",
+          "file": "geonwoo_v8.mp3",
+          "voice": {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "name": "Will",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Geonwoo!",
+          "text": "[playful] Let's go, Geonwoo!",
+          "file": "geonwoo_v9.mp3",
+          "voice": {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "name": "Matilda",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Geonwoo!",
+          "text": "[friendly] Over to you, Geonwoo!",
+          "file": "geonwoo_v10.mp3",
+          "voice": {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "name": "Bill",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -996,7 +1767,11 @@
         "Z3R5wn05IrDiVCyEkUrK",
         "pqHfZKP75CvOlQylNhV4",
         "FGY2WhTYpPnrIDTdsKH5",
-        "cjVigY5qzO86Huf0OWal"
+        "cjVigY5qzO86Huf0OWal",
+        "EXAVITQu4vr4xnSDxMaL",
+        "bIHbv24MWmeRgasZH58o",
+        "cgSgspJ2msm6clMCkdW9",
+        "CwhRBWXzGAHq8TQ4Fs17"
       ],
       "usedVoiceNames": [
         "Bella",
@@ -1004,14 +1779,22 @@
         "Arabella",
         "Bill",
         "Laura",
-        "Eric"
+        "Eric",
+        "Sarah",
+        "Will",
+        "Jessica",
+        "Roger"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Hanyul's turn!",
@@ -1019,7 +1802,11 @@
         "Your turn, Hanyul!",
         "You're up, Hanyul!",
         "Ready, Hanyul? It's your turn!",
-        "Go for it, Hanyul!"
+        "Go for it, Hanyul!",
+        "Next up, Hanyul!",
+        "Step right up, Hanyul!",
+        "Let's go, Hanyul!",
+        "Over to you, Hanyul!"
       ],
       "files": [
         "audio/players/hanyul_v1.mp3",
@@ -1027,7 +1814,11 @@
         "audio/players/hanyul_v3.mp3",
         "audio/players/hanyul_v4.mp3",
         "audio/players/hanyul_v5.mp3",
-        "audio/players/hanyul_v6.mp3"
+        "audio/players/hanyul_v6.mp3",
+        "audio/players/hanyul_v7.mp3",
+        "audio/players/hanyul_v8.mp3",
+        "audio/players/hanyul_v9.mp3",
+        "audio/players/hanyul_v10.mp3"
       ],
       "variations": [
         {
@@ -1107,6 +1898,58 @@
             "name": "Eric",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Hanyul!",
+          "text": "[excited] Next up, Hanyul!",
+          "file": "hanyul_v7.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Hanyul!",
+          "text": "[cheerful] Step right up, Hanyul!",
+          "file": "hanyul_v8.mp3",
+          "voice": {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "name": "Will",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Hanyul!",
+          "text": "[playful] Let's go, Hanyul!",
+          "file": "hanyul_v9.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Hanyul!",
+          "text": "[friendly] Over to you, Hanyul!",
+          "file": "hanyul_v10.mp3",
+          "voice": {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "name": "Roger",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -1119,7 +1962,11 @@
         "TX3LPaxmHKxFdv7VOQHJ",
         "EXAVITQu4vr4xnSDxMaL",
         "hpp4J3VqNfWAUOO0d1Us",
-        "nPczCjzI2devNBz1zQrb"
+        "nPczCjzI2devNBz1zQrb",
+        "XrExE9yKIg1WjnnlVkGX",
+        "pqHfZKP75CvOlQylNhV4",
+        "FGY2WhTYpPnrIDTdsKH5",
+        "iP95p4xoKVk53GoZ742B"
       ],
       "usedVoiceNames": [
         "Will",
@@ -1127,14 +1974,22 @@
         "Liam",
         "Sarah",
         "Bella",
-        "Brian"
+        "Brian",
+        "Matilda",
+        "Bill",
+        "Laura",
+        "Chris"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Henry's turn!",
@@ -1142,7 +1997,11 @@
         "Your turn, Henry!",
         "You're up, Henry!",
         "Ready, Henry? It's your turn!",
-        "Go for it, Henry!"
+        "Go for it, Henry!",
+        "Next up, Henry!",
+        "Step right up, Henry!",
+        "Let's go, Henry!",
+        "Over to you, Henry!"
       ],
       "files": [
         "audio/players/henry_v1.mp3",
@@ -1150,7 +2009,11 @@
         "audio/players/henry_v3.mp3",
         "audio/players/henry_v4.mp3",
         "audio/players/henry_v5.mp3",
-        "audio/players/henry_v6.mp3"
+        "audio/players/henry_v6.mp3",
+        "audio/players/henry_v7.mp3",
+        "audio/players/henry_v8.mp3",
+        "audio/players/henry_v9.mp3",
+        "audio/players/henry_v10.mp3"
       ],
       "variations": [
         {
@@ -1230,6 +2093,58 @@
             "name": "Brian",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Henry!",
+          "text": "[excited] Next up, Henry!",
+          "file": "henry_v7.mp3",
+          "voice": {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "name": "Matilda",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Henry!",
+          "text": "[cheerful] Step right up, Henry!",
+          "file": "henry_v8.mp3",
+          "voice": {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "name": "Bill",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Henry!",
+          "text": "[playful] Let's go, Henry!",
+          "file": "henry_v9.mp3",
+          "voice": {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "name": "Laura",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Henry!",
+          "text": "[friendly] Over to you, Henry!",
+          "file": "henry_v10.mp3",
+          "voice": {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "name": "Chris",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -1242,7 +2157,11 @@
         "XrExE9yKIg1WjnnlVkGX",
         "iP95p4xoKVk53GoZ742B",
         "Z3R5wn05IrDiVCyEkUrK",
-        "pqHfZKP75CvOlQylNhV4"
+        "pqHfZKP75CvOlQylNhV4",
+        "cgSgspJ2msm6clMCkdW9",
+        "CwhRBWXzGAHq8TQ4Fs17",
+        "FGY2WhTYpPnrIDTdsKH5",
+        "N2lVS1w4EtoT3dr4eOWO"
       ],
       "usedVoiceNames": [
         "Sarah",
@@ -1250,14 +2169,22 @@
         "Matilda",
         "Chris",
         "Arabella",
-        "Bill"
+        "Bill",
+        "Jessica",
+        "Roger",
+        "Laura",
+        "Callum"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Ihan's turn!",
@@ -1265,7 +2192,11 @@
         "Your turn, Ihan!",
         "You're up, Ihan!",
         "Ready, Ihan? It's your turn!",
-        "Go for it, Ihan!"
+        "Go for it, Ihan!",
+        "Next up, Ihan!",
+        "Step right up, Ihan!",
+        "Let's go, Ihan!",
+        "Over to you, Ihan!"
       ],
       "files": [
         "audio/players/ihan_v1.mp3",
@@ -1273,7 +2204,11 @@
         "audio/players/ihan_v3.mp3",
         "audio/players/ihan_v4.mp3",
         "audio/players/ihan_v5.mp3",
-        "audio/players/ihan_v6.mp3"
+        "audio/players/ihan_v6.mp3",
+        "audio/players/ihan_v7.mp3",
+        "audio/players/ihan_v8.mp3",
+        "audio/players/ihan_v9.mp3",
+        "audio/players/ihan_v10.mp3"
       ],
       "variations": [
         {
@@ -1353,6 +2288,58 @@
             "name": "Bill",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Ihan!",
+          "text": "[excited] Next up, Ihan!",
+          "file": "ihan_v7.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Ihan!",
+          "text": "[cheerful] Step right up, Ihan!",
+          "file": "ihan_v8.mp3",
+          "voice": {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "name": "Roger",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Ihan!",
+          "text": "[playful] Let's go, Ihan!",
+          "file": "ihan_v9.mp3",
+          "voice": {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "name": "Laura",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Ihan!",
+          "text": "[friendly] Over to you, Ihan!",
+          "file": "ihan_v10.mp3",
+          "voice": {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "name": "Callum",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -1365,7 +2352,11 @@
         "cjVigY5qzO86Huf0OWal",
         "cgSgspJ2msm6clMCkdW9",
         "FGY2WhTYpPnrIDTdsKH5",
-        "CwhRBWXzGAHq8TQ4Fs17"
+        "CwhRBWXzGAHq8TQ4Fs17",
+        "Z3R5wn05IrDiVCyEkUrK",
+        "TX3LPaxmHKxFdv7VOQHJ",
+        "EXAVITQu4vr4xnSDxMaL",
+        "nPczCjzI2devNBz1zQrb"
       ],
       "usedVoiceNames": [
         "Chris",
@@ -1373,14 +2364,22 @@
         "Eric",
         "Jessica",
         "Laura",
-        "Roger"
+        "Roger",
+        "Arabella",
+        "Liam",
+        "Sarah",
+        "Brian"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Jinhyeok's turn!",
@@ -1388,7 +2387,11 @@
         "Your turn, Jinhyeok!",
         "You're up, Jinhyeok!",
         "Ready, Jinhyeok? It's your turn!",
-        "Go for it, Jinhyeok!"
+        "Go for it, Jinhyeok!",
+        "Next up, Jinhyeok!",
+        "Step right up, Jinhyeok!",
+        "Let's go, Jinhyeok!",
+        "Over to you, Jinhyeok!"
       ],
       "files": [
         "audio/players/jinhyeok_v1.mp3",
@@ -1396,7 +2399,11 @@
         "audio/players/jinhyeok_v3.mp3",
         "audio/players/jinhyeok_v4.mp3",
         "audio/players/jinhyeok_v5.mp3",
-        "audio/players/jinhyeok_v6.mp3"
+        "audio/players/jinhyeok_v6.mp3",
+        "audio/players/jinhyeok_v7.mp3",
+        "audio/players/jinhyeok_v8.mp3",
+        "audio/players/jinhyeok_v9.mp3",
+        "audio/players/jinhyeok_v10.mp3"
       ],
       "variations": [
         {
@@ -1476,6 +2483,58 @@
             "name": "Roger",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Jinhyeok!",
+          "text": "[excited] Next up, Jinhyeok!",
+          "file": "jinhyeok_v7.mp3",
+          "voice": {
+            "id": "Z3R5wn05IrDiVCyEkUrK",
+            "name": "Arabella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Jinhyeok!",
+          "text": "[cheerful] Step right up, Jinhyeok!",
+          "file": "jinhyeok_v8.mp3",
+          "voice": {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "name": "Liam",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Jinhyeok!",
+          "text": "[playful] Let's go, Jinhyeok!",
+          "file": "jinhyeok_v9.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Jinhyeok!",
+          "text": "[friendly] Over to you, Jinhyeok!",
+          "file": "jinhyeok_v10.mp3",
+          "voice": {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "name": "Brian",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -1488,7 +2547,11 @@
         "FGY2WhTYpPnrIDTdsKH5",
         "N2lVS1w4EtoT3dr4eOWO",
         "Z3R5wn05IrDiVCyEkUrK",
-        "TX3LPaxmHKxFdv7VOQHJ"
+        "TX3LPaxmHKxFdv7VOQHJ",
+        "XrExE9yKIg1WjnnlVkGX",
+        "bIHbv24MWmeRgasZH58o",
+        "hpp4J3VqNfWAUOO0d1Us",
+        "CwhRBWXzGAHq8TQ4Fs17"
       ],
       "usedVoiceNames": [
         "Jessica",
@@ -1496,14 +2559,22 @@
         "Laura",
         "Callum",
         "Arabella",
-        "Liam"
+        "Liam",
+        "Matilda",
+        "Will",
+        "Bella",
+        "Roger"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Joe's turn!",
@@ -1511,7 +2582,11 @@
         "Your turn, Joe!",
         "You're up, Joe!",
         "Ready, Joe? It's your turn!",
-        "Go for it, Joe!"
+        "Go for it, Joe!",
+        "Next up, Joe!",
+        "Step right up, Joe!",
+        "Let's go, Joe!",
+        "Over to you, Joe!"
       ],
       "files": [
         "audio/players/joe_v1.mp3",
@@ -1519,7 +2594,11 @@
         "audio/players/joe_v3.mp3",
         "audio/players/joe_v4.mp3",
         "audio/players/joe_v5.mp3",
-        "audio/players/joe_v6.mp3"
+        "audio/players/joe_v6.mp3",
+        "audio/players/joe_v7.mp3",
+        "audio/players/joe_v8.mp3",
+        "audio/players/joe_v9.mp3",
+        "audio/players/joe_v10.mp3"
       ],
       "variations": [
         {
@@ -1599,6 +2678,58 @@
             "name": "Liam",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Joe!",
+          "text": "[excited] Next up, Joe!",
+          "file": "joe_v7.mp3",
+          "voice": {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "name": "Matilda",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Joe!",
+          "text": "[cheerful] Step right up, Joe!",
+          "file": "joe_v8.mp3",
+          "voice": {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "name": "Will",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Joe!",
+          "text": "[playful] Let's go, Joe!",
+          "file": "joe_v9.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Joe!",
+          "text": "[friendly] Over to you, Joe!",
+          "file": "joe_v10.mp3",
+          "voice": {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "name": "Roger",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -1611,7 +2742,11 @@
         "bIHbv24MWmeRgasZH58o",
         "Z3R5wn05IrDiVCyEkUrK",
         "EXAVITQu4vr4xnSDxMaL",
-        "iP95p4xoKVk53GoZ742B"
+        "iP95p4xoKVk53GoZ742B",
+        "cgSgspJ2msm6clMCkdW9",
+        "nPczCjzI2devNBz1zQrb",
+        "XrExE9yKIg1WjnnlVkGX",
+        "TX3LPaxmHKxFdv7VOQHJ"
       ],
       "usedVoiceNames": [
         "Callum",
@@ -1619,14 +2754,22 @@
         "Will",
         "Arabella",
         "Sarah",
-        "Chris"
+        "Chris",
+        "Jessica",
+        "Brian",
+        "Matilda",
+        "Liam"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Juni's turn!",
@@ -1634,7 +2777,11 @@
         "Your turn, Juni!",
         "You're up, Juni!",
         "Ready, Juni? It's your turn!",
-        "Go for it, Juni!"
+        "Go for it, Juni!",
+        "Next up, Juni!",
+        "Step right up, Juni!",
+        "Let's go, Juni!",
+        "Over to you, Juni!"
       ],
       "files": [
         "audio/players/juni_v1.mp3",
@@ -1642,7 +2789,11 @@
         "audio/players/juni_v3.mp3",
         "audio/players/juni_v4.mp3",
         "audio/players/juni_v5.mp3",
-        "audio/players/juni_v6.mp3"
+        "audio/players/juni_v6.mp3",
+        "audio/players/juni_v7.mp3",
+        "audio/players/juni_v8.mp3",
+        "audio/players/juni_v9.mp3",
+        "audio/players/juni_v10.mp3"
       ],
       "variations": [
         {
@@ -1722,6 +2873,58 @@
             "name": "Chris",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Juni!",
+          "text": "[excited] Next up, Juni!",
+          "file": "juni_v7.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Juni!",
+          "text": "[cheerful] Step right up, Juni!",
+          "file": "juni_v8.mp3",
+          "voice": {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "name": "Brian",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Juni!",
+          "text": "[playful] Let's go, Juni!",
+          "file": "juni_v9.mp3",
+          "voice": {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "name": "Matilda",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Juni!",
+          "text": "[friendly] Over to you, Juni!",
+          "file": "juni_v10.mp3",
+          "voice": {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "name": "Liam",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -1734,7 +2937,11 @@
         "Z3R5wn05IrDiVCyEkUrK",
         "nPczCjzI2devNBz1zQrb",
         "XrExE9yKIg1WjnnlVkGX",
-        "cjVigY5qzO86Huf0OWal"
+        "cjVigY5qzO86Huf0OWal",
+        "FGY2WhTYpPnrIDTdsKH5",
+        "pqHfZKP75CvOlQylNhV4",
+        "cgSgspJ2msm6clMCkdW9",
+        "iP95p4xoKVk53GoZ742B"
       ],
       "usedVoiceNames": [
         "Bella",
@@ -1742,14 +2949,22 @@
         "Arabella",
         "Brian",
         "Matilda",
-        "Eric"
+        "Eric",
+        "Laura",
+        "Bill",
+        "Jessica",
+        "Chris"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Kai's turn!",
@@ -1757,7 +2972,11 @@
         "Your turn, Kai!",
         "You're up, Kai!",
         "Ready, Kai? It's your turn!",
-        "Go for it, Kai!"
+        "Go for it, Kai!",
+        "Next up, Kai!",
+        "Step right up, Kai!",
+        "Let's go, Kai!",
+        "Over to you, Kai!"
       ],
       "files": [
         "audio/players/kai_v1.mp3",
@@ -1765,7 +2984,11 @@
         "audio/players/kai_v3.mp3",
         "audio/players/kai_v4.mp3",
         "audio/players/kai_v5.mp3",
-        "audio/players/kai_v6.mp3"
+        "audio/players/kai_v6.mp3",
+        "audio/players/kai_v7.mp3",
+        "audio/players/kai_v8.mp3",
+        "audio/players/kai_v9.mp3",
+        "audio/players/kai_v10.mp3"
       ],
       "variations": [
         {
@@ -1845,6 +3068,58 @@
             "name": "Eric",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Kai!",
+          "text": "[excited] Next up, Kai!",
+          "file": "kai_v7.mp3",
+          "voice": {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "name": "Laura",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Kai!",
+          "text": "[cheerful] Step right up, Kai!",
+          "file": "kai_v8.mp3",
+          "voice": {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "name": "Bill",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Kai!",
+          "text": "[playful] Let's go, Kai!",
+          "file": "kai_v9.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Kai!",
+          "text": "[friendly] Over to you, Kai!",
+          "file": "kai_v10.mp3",
+          "voice": {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "name": "Chris",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -1857,7 +3132,11 @@
         "iP95p4xoKVk53GoZ742B",
         "XrExE9yKIg1WjnnlVkGX",
         "cgSgspJ2msm6clMCkdW9",
-        "nPczCjzI2devNBz1zQrb"
+        "nPczCjzI2devNBz1zQrb",
+        "EXAVITQu4vr4xnSDxMaL",
+        "CwhRBWXzGAHq8TQ4Fs17",
+        "hpp4J3VqNfWAUOO0d1Us",
+        "bIHbv24MWmeRgasZH58o"
       ],
       "usedVoiceNames": [
         "Liam",
@@ -1865,14 +3144,22 @@
         "Chris",
         "Matilda",
         "Jessica",
-        "Brian"
+        "Brian",
+        "Sarah",
+        "Roger",
+        "Bella",
+        "Will"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Lucas's turn!",
@@ -1880,7 +3167,11 @@
         "Your turn, Lucas!",
         "You're up, Lucas!",
         "Ready, Lucas? It's your turn!",
-        "Go for it, Lucas!"
+        "Go for it, Lucas!",
+        "Next up, Lucas!",
+        "Step right up, Lucas!",
+        "Let's go, Lucas!",
+        "Over to you, Lucas!"
       ],
       "files": [
         "audio/players/lucas_v1.mp3",
@@ -1888,7 +3179,11 @@
         "audio/players/lucas_v3.mp3",
         "audio/players/lucas_v4.mp3",
         "audio/players/lucas_v5.mp3",
-        "audio/players/lucas_v6.mp3"
+        "audio/players/lucas_v6.mp3",
+        "audio/players/lucas_v7.mp3",
+        "audio/players/lucas_v8.mp3",
+        "audio/players/lucas_v9.mp3",
+        "audio/players/lucas_v10.mp3"
       ],
       "variations": [
         {
@@ -1968,6 +3263,58 @@
             "name": "Brian",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Lucas!",
+          "text": "[excited] Next up, Lucas!",
+          "file": "lucas_v7.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Lucas!",
+          "text": "[cheerful] Step right up, Lucas!",
+          "file": "lucas_v8.mp3",
+          "voice": {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "name": "Roger",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Lucas!",
+          "text": "[playful] Let's go, Lucas!",
+          "file": "lucas_v9.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Lucas!",
+          "text": "[friendly] Over to you, Lucas!",
+          "file": "lucas_v10.mp3",
+          "voice": {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "name": "Will",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -1980,7 +3327,11 @@
         "XrExE9yKIg1WjnnlVkGX",
         "CwhRBWXzGAHq8TQ4Fs17",
         "FGY2WhTYpPnrIDTdsKH5",
-        "nPczCjzI2devNBz1zQrb"
+        "nPczCjzI2devNBz1zQrb",
+        "cgSgspJ2msm6clMCkdW9",
+        "TX3LPaxmHKxFdv7VOQHJ",
+        "hpp4J3VqNfWAUOO0d1Us",
+        "pqHfZKP75CvOlQylNhV4"
       ],
       "usedVoiceNames": [
         "Sarah",
@@ -1988,14 +3339,22 @@
         "Matilda",
         "Roger",
         "Laura",
-        "Brian"
+        "Brian",
+        "Jessica",
+        "Liam",
+        "Bella",
+        "Bill"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Luna's turn!",
@@ -2003,7 +3362,11 @@
         "Your turn, Luna!",
         "You're up, Luna!",
         "Ready, Luna? It's your turn!",
-        "Go for it, Luna!"
+        "Go for it, Luna!",
+        "Next up, Luna!",
+        "Step right up, Luna!",
+        "Let's go, Luna!",
+        "Over to you, Luna!"
       ],
       "files": [
         "audio/players/luna_v1.mp3",
@@ -2011,7 +3374,11 @@
         "audio/players/luna_v3.mp3",
         "audio/players/luna_v4.mp3",
         "audio/players/luna_v5.mp3",
-        "audio/players/luna_v6.mp3"
+        "audio/players/luna_v6.mp3",
+        "audio/players/luna_v7.mp3",
+        "audio/players/luna_v8.mp3",
+        "audio/players/luna_v9.mp3",
+        "audio/players/luna_v10.mp3"
       ],
       "variations": [
         {
@@ -2091,6 +3458,58 @@
             "name": "Brian",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Luna!",
+          "text": "[excited] Next up, Luna!",
+          "file": "luna_v7.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Luna!",
+          "text": "[cheerful] Step right up, Luna!",
+          "file": "luna_v8.mp3",
+          "voice": {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "name": "Liam",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Luna!",
+          "text": "[playful] Let's go, Luna!",
+          "file": "luna_v9.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Luna!",
+          "text": "[friendly] Over to you, Luna!",
+          "file": "luna_v10.mp3",
+          "voice": {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "name": "Bill",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -2103,7 +3522,11 @@
         "N2lVS1w4EtoT3dr4eOWO",
         "FGY2WhTYpPnrIDTdsKH5",
         "Z3R5wn05IrDiVCyEkUrK",
-        "CwhRBWXzGAHq8TQ4Fs17"
+        "CwhRBWXzGAHq8TQ4Fs17",
+        "hpp4J3VqNfWAUOO0d1Us",
+        "iP95p4xoKVk53GoZ742B",
+        "EXAVITQu4vr4xnSDxMaL",
+        "TX3LPaxmHKxFdv7VOQHJ"
       ],
       "usedVoiceNames": [
         "Eric",
@@ -2111,14 +3534,22 @@
         "Callum",
         "Laura",
         "Arabella",
-        "Roger"
+        "Roger",
+        "Bella",
+        "Chris",
+        "Sarah",
+        "Liam"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Ronaldo's turn!",
@@ -2126,7 +3557,11 @@
         "Your turn, Ronaldo!",
         "You're up, Ronaldo!",
         "Ready, Ronaldo? It's your turn!",
-        "Go for it, Ronaldo!"
+        "Go for it, Ronaldo!",
+        "Next up, Ronaldo!",
+        "Step right up, Ronaldo!",
+        "Let's go, Ronaldo!",
+        "Over to you, Ronaldo!"
       ],
       "files": [
         "audio/players/ronaldo_v1.mp3",
@@ -2134,7 +3569,11 @@
         "audio/players/ronaldo_v3.mp3",
         "audio/players/ronaldo_v4.mp3",
         "audio/players/ronaldo_v5.mp3",
-        "audio/players/ronaldo_v6.mp3"
+        "audio/players/ronaldo_v6.mp3",
+        "audio/players/ronaldo_v7.mp3",
+        "audio/players/ronaldo_v8.mp3",
+        "audio/players/ronaldo_v9.mp3",
+        "audio/players/ronaldo_v10.mp3"
       ],
       "variations": [
         {
@@ -2214,6 +3653,58 @@
             "name": "Roger",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Ronaldo!",
+          "text": "[excited] Next up, Ronaldo!",
+          "file": "ronaldo_v7.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Ronaldo!",
+          "text": "[cheerful] Step right up, Ronaldo!",
+          "file": "ronaldo_v8.mp3",
+          "voice": {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "name": "Chris",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Ronaldo!",
+          "text": "[playful] Let's go, Ronaldo!",
+          "file": "ronaldo_v9.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Ronaldo!",
+          "text": "[friendly] Over to you, Ronaldo!",
+          "file": "ronaldo_v10.mp3",
+          "voice": {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "name": "Liam",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -2226,7 +3717,11 @@
         "FGY2WhTYpPnrIDTdsKH5",
         "iP95p4xoKVk53GoZ742B",
         "XrExE9yKIg1WjnnlVkGX",
-        "TX3LPaxmHKxFdv7VOQHJ"
+        "TX3LPaxmHKxFdv7VOQHJ",
+        "EXAVITQu4vr4xnSDxMaL",
+        "nPczCjzI2devNBz1zQrb",
+        "hpp4J3VqNfWAUOO0d1Us",
+        "bIHbv24MWmeRgasZH58o"
       ],
       "usedVoiceNames": [
         "Jessica",
@@ -2234,14 +3729,22 @@
         "Laura",
         "Chris",
         "Matilda",
-        "Liam"
+        "Liam",
+        "Sarah",
+        "Brian",
+        "Bella",
+        "Will"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Sarah's turn!",
@@ -2249,7 +3752,11 @@
         "Your turn, Sarah!",
         "You're up, Sarah!",
         "Ready, Sarah? It's your turn!",
-        "Go for it, Sarah!"
+        "Go for it, Sarah!",
+        "Next up, Sarah!",
+        "Step right up, Sarah!",
+        "Let's go, Sarah!",
+        "Over to you, Sarah!"
       ],
       "files": [
         "audio/players/sarah_v1.mp3",
@@ -2257,7 +3764,11 @@
         "audio/players/sarah_v3.mp3",
         "audio/players/sarah_v4.mp3",
         "audio/players/sarah_v5.mp3",
-        "audio/players/sarah_v6.mp3"
+        "audio/players/sarah_v6.mp3",
+        "audio/players/sarah_v7.mp3",
+        "audio/players/sarah_v8.mp3",
+        "audio/players/sarah_v9.mp3",
+        "audio/players/sarah_v10.mp3"
       ],
       "variations": [
         {
@@ -2337,6 +3848,58 @@
             "name": "Liam",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Sarah!",
+          "text": "[excited] Next up, Sarah!",
+          "file": "sarah_v7.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Sarah!",
+          "text": "[cheerful] Step right up, Sarah!",
+          "file": "sarah_v8.mp3",
+          "voice": {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "name": "Brian",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Sarah!",
+          "text": "[playful] Let's go, Sarah!",
+          "file": "sarah_v9.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Sarah!",
+          "text": "[friendly] Over to you, Sarah!",
+          "file": "sarah_v10.mp3",
+          "voice": {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "name": "Will",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -2349,7 +3912,11 @@
         "TX3LPaxmHKxFdv7VOQHJ",
         "EXAVITQu4vr4xnSDxMaL",
         "cgSgspJ2msm6clMCkdW9",
-        "cjVigY5qzO86Huf0OWal"
+        "cjVigY5qzO86Huf0OWal",
+        "hpp4J3VqNfWAUOO0d1Us",
+        "pqHfZKP75CvOlQylNhV4",
+        "XrExE9yKIg1WjnnlVkGX",
+        "nPczCjzI2devNBz1zQrb"
       ],
       "usedVoiceNames": [
         "Will",
@@ -2357,14 +3924,22 @@
         "Liam",
         "Sarah",
         "Jessica",
-        "Eric"
+        "Eric",
+        "Bella",
+        "Bill",
+        "Matilda",
+        "Brian"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Seven's turn!",
@@ -2372,7 +3947,11 @@
         "Your turn, Seven!",
         "You're up, Seven!",
         "Ready, Seven? It's your turn!",
-        "Go for it, Seven!"
+        "Go for it, Seven!",
+        "Next up, Seven!",
+        "Step right up, Seven!",
+        "Let's go, Seven!",
+        "Over to you, Seven!"
       ],
       "files": [
         "audio/players/seven_v1.mp3",
@@ -2380,7 +3959,11 @@
         "audio/players/seven_v3.mp3",
         "audio/players/seven_v4.mp3",
         "audio/players/seven_v5.mp3",
-        "audio/players/seven_v6.mp3"
+        "audio/players/seven_v6.mp3",
+        "audio/players/seven_v7.mp3",
+        "audio/players/seven_v8.mp3",
+        "audio/players/seven_v9.mp3",
+        "audio/players/seven_v10.mp3"
       ],
       "variations": [
         {
@@ -2460,6 +4043,58 @@
             "name": "Eric",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Seven!",
+          "text": "[excited] Next up, Seven!",
+          "file": "seven_v7.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Seven!",
+          "text": "[cheerful] Step right up, Seven!",
+          "file": "seven_v8.mp3",
+          "voice": {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "name": "Bill",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Seven!",
+          "text": "[playful] Let's go, Seven!",
+          "file": "seven_v9.mp3",
+          "voice": {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "name": "Matilda",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Seven!",
+          "text": "[friendly] Over to you, Seven!",
+          "file": "seven_v10.mp3",
+          "voice": {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "name": "Brian",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -2472,7 +4107,11 @@
         "Z3R5wn05IrDiVCyEkUrK",
         "bIHbv24MWmeRgasZH58o",
         "FGY2WhTYpPnrIDTdsKH5",
-        "N2lVS1w4EtoT3dr4eOWO"
+        "N2lVS1w4EtoT3dr4eOWO",
+        "EXAVITQu4vr4xnSDxMaL",
+        "CwhRBWXzGAHq8TQ4Fs17",
+        "cgSgspJ2msm6clMCkdW9",
+        "pqHfZKP75CvOlQylNhV4"
       ],
       "usedVoiceNames": [
         "Bella",
@@ -2480,14 +4119,22 @@
         "Arabella",
         "Will",
         "Laura",
-        "Callum"
+        "Callum",
+        "Sarah",
+        "Roger",
+        "Jessica",
+        "Bill"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Sia's turn!",
@@ -2495,7 +4142,11 @@
         "Your turn, Sia!",
         "You're up, Sia!",
         "Ready, Sia? It's your turn!",
-        "Go for it, Sia!"
+        "Go for it, Sia!",
+        "Next up, Sia!",
+        "Step right up, Sia!",
+        "Let's go, Sia!",
+        "Over to you, Sia!"
       ],
       "files": [
         "audio/players/sia_v1.mp3",
@@ -2503,7 +4154,11 @@
         "audio/players/sia_v3.mp3",
         "audio/players/sia_v4.mp3",
         "audio/players/sia_v5.mp3",
-        "audio/players/sia_v6.mp3"
+        "audio/players/sia_v6.mp3",
+        "audio/players/sia_v7.mp3",
+        "audio/players/sia_v8.mp3",
+        "audio/players/sia_v9.mp3",
+        "audio/players/sia_v10.mp3"
       ],
       "variations": [
         {
@@ -2583,6 +4238,58 @@
             "name": "Callum",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Sia!",
+          "text": "[excited] Next up, Sia!",
+          "file": "sia_v7.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Sia!",
+          "text": "[cheerful] Step right up, Sia!",
+          "file": "sia_v8.mp3",
+          "voice": {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "name": "Roger",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Sia!",
+          "text": "[playful] Let's go, Sia!",
+          "file": "sia_v9.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Sia!",
+          "text": "[friendly] Over to you, Sia!",
+          "file": "sia_v10.mp3",
+          "voice": {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "name": "Bill",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -2595,7 +4302,11 @@
         "cjVigY5qzO86Huf0OWal",
         "cgSgspJ2msm6clMCkdW9",
         "EXAVITQu4vr4xnSDxMaL",
-        "nPczCjzI2devNBz1zQrb"
+        "nPczCjzI2devNBz1zQrb",
+        "XrExE9yKIg1WjnnlVkGX",
+        "TX3LPaxmHKxFdv7VOQHJ",
+        "hpp4J3VqNfWAUOO0d1Us",
+        "N2lVS1w4EtoT3dr4eOWO"
       ],
       "usedVoiceNames": [
         "Chris",
@@ -2603,14 +4314,22 @@
         "Eric",
         "Jessica",
         "Sarah",
-        "Brian"
+        "Brian",
+        "Matilda",
+        "Liam",
+        "Bella",
+        "Callum"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Siwoo's turn!",
@@ -2618,7 +4337,11 @@
         "Your turn, Siwoo!",
         "You're up, Siwoo!",
         "Ready, Siwoo? It's your turn!",
-        "Go for it, Siwoo!"
+        "Go for it, Siwoo!",
+        "Next up, Siwoo!",
+        "Step right up, Siwoo!",
+        "Let's go, Siwoo!",
+        "Over to you, Siwoo!"
       ],
       "files": [
         "audio/players/siwoo_v1.mp3",
@@ -2626,7 +4349,11 @@
         "audio/players/siwoo_v3.mp3",
         "audio/players/siwoo_v4.mp3",
         "audio/players/siwoo_v5.mp3",
-        "audio/players/siwoo_v6.mp3"
+        "audio/players/siwoo_v6.mp3",
+        "audio/players/siwoo_v7.mp3",
+        "audio/players/siwoo_v8.mp3",
+        "audio/players/siwoo_v9.mp3",
+        "audio/players/siwoo_v10.mp3"
       ],
       "variations": [
         {
@@ -2706,6 +4433,58 @@
             "name": "Brian",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Siwoo!",
+          "text": "[excited] Next up, Siwoo!",
+          "file": "siwoo_v7.mp3",
+          "voice": {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "name": "Matilda",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Siwoo!",
+          "text": "[cheerful] Step right up, Siwoo!",
+          "file": "siwoo_v8.mp3",
+          "voice": {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "name": "Liam",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Siwoo!",
+          "text": "[playful] Let's go, Siwoo!",
+          "file": "siwoo_v9.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Siwoo!",
+          "text": "[friendly] Over to you, Siwoo!",
+          "file": "siwoo_v10.mp3",
+          "voice": {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "name": "Callum",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -2718,7 +4497,11 @@
         "XrExE9yKIg1WjnnlVkGX",
         "pqHfZKP75CvOlQylNhV4",
         "Z3R5wn05IrDiVCyEkUrK",
-        "nPczCjzI2devNBz1zQrb"
+        "nPczCjzI2devNBz1zQrb",
+        "cgSgspJ2msm6clMCkdW9",
+        "iP95p4xoKVk53GoZ742B",
+        "FGY2WhTYpPnrIDTdsKH5",
+        "N2lVS1w4EtoT3dr4eOWO"
       ],
       "usedVoiceNames": [
         "Sarah",
@@ -2726,14 +4509,22 @@
         "Matilda",
         "Bill",
         "Arabella",
-        "Brian"
+        "Brian",
+        "Jessica",
+        "Chris",
+        "Laura",
+        "Callum"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Siyoon's turn!",
@@ -2741,7 +4532,11 @@
         "Your turn, Siyoon!",
         "You're up, Siyoon!",
         "Ready, Siyoon? It's your turn!",
-        "Go for it, Siyoon!"
+        "Go for it, Siyoon!",
+        "Next up, Siyoon!",
+        "Step right up, Siyoon!",
+        "Let's go, Siyoon!",
+        "Over to you, Siyoon!"
       ],
       "files": [
         "audio/players/siyoon_v1.mp3",
@@ -2749,7 +4544,11 @@
         "audio/players/siyoon_v3.mp3",
         "audio/players/siyoon_v4.mp3",
         "audio/players/siyoon_v5.mp3",
-        "audio/players/siyoon_v6.mp3"
+        "audio/players/siyoon_v6.mp3",
+        "audio/players/siyoon_v7.mp3",
+        "audio/players/siyoon_v8.mp3",
+        "audio/players/siyoon_v9.mp3",
+        "audio/players/siyoon_v10.mp3"
       ],
       "variations": [
         {
@@ -2829,6 +4628,58 @@
             "name": "Brian",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Siyoon!",
+          "text": "[excited] Next up, Siyoon!",
+          "file": "siyoon_v7.mp3",
+          "voice": {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "name": "Jessica",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Siyoon!",
+          "text": "[cheerful] Step right up, Siyoon!",
+          "file": "siyoon_v8.mp3",
+          "voice": {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "name": "Chris",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Siyoon!",
+          "text": "[playful] Let's go, Siyoon!",
+          "file": "siyoon_v9.mp3",
+          "voice": {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "name": "Laura",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Siyoon!",
+          "text": "[friendly] Over to you, Siyoon!",
+          "file": "siyoon_v10.mp3",
+          "voice": {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "name": "Callum",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -2841,7 +4692,11 @@
         "bIHbv24MWmeRgasZH58o",
         "hpp4J3VqNfWAUOO0d1Us",
         "cgSgspJ2msm6clMCkdW9",
-        "CwhRBWXzGAHq8TQ4Fs17"
+        "CwhRBWXzGAHq8TQ4Fs17",
+        "Z3R5wn05IrDiVCyEkUrK",
+        "cjVigY5qzO86Huf0OWal",
+        "EXAVITQu4vr4xnSDxMaL",
+        "nPczCjzI2devNBz1zQrb"
       ],
       "usedVoiceNames": [
         "Callum",
@@ -2849,14 +4704,22 @@
         "Will",
         "Bella",
         "Jessica",
-        "Roger"
+        "Roger",
+        "Arabella",
+        "Eric",
+        "Sarah",
+        "Brian"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Soye's turn!",
@@ -2864,7 +4727,11 @@
         "Your turn, Soye!",
         "You're up, Soye!",
         "Ready, Soye? It's your turn!",
-        "Go for it, Soye!"
+        "Go for it, Soye!",
+        "Next up, Soye!",
+        "Step right up, Soye!",
+        "Let's go, Soye!",
+        "Over to you, Soye!"
       ],
       "files": [
         "audio/players/soye_v1.mp3",
@@ -2872,7 +4739,11 @@
         "audio/players/soye_v3.mp3",
         "audio/players/soye_v4.mp3",
         "audio/players/soye_v5.mp3",
-        "audio/players/soye_v6.mp3"
+        "audio/players/soye_v6.mp3",
+        "audio/players/soye_v7.mp3",
+        "audio/players/soye_v8.mp3",
+        "audio/players/soye_v9.mp3",
+        "audio/players/soye_v10.mp3"
       ],
       "variations": [
         {
@@ -2952,6 +4823,58 @@
             "name": "Roger",
             "gender": "MALE"
           }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Soye!",
+          "text": "[excited] Next up, Soye!",
+          "file": "soye_v7.mp3",
+          "voice": {
+            "id": "Z3R5wn05IrDiVCyEkUrK",
+            "name": "Arabella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Soye!",
+          "text": "[cheerful] Step right up, Soye!",
+          "file": "soye_v8.mp3",
+          "voice": {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "name": "Eric",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Soye!",
+          "text": "[playful] Let's go, Soye!",
+          "file": "soye_v9.mp3",
+          "voice": {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "name": "Sarah",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Soye!",
+          "text": "[friendly] Over to you, Soye!",
+          "file": "soye_v10.mp3",
+          "voice": {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "name": "Brian",
+            "gender": "MALE"
+          }
         }
       ]
     },
@@ -2964,7 +4887,11 @@
         "FGY2WhTYpPnrIDTdsKH5",
         "TX3LPaxmHKxFdv7VOQHJ",
         "Z3R5wn05IrDiVCyEkUrK",
-        "iP95p4xoKVk53GoZ742B"
+        "iP95p4xoKVk53GoZ742B",
+        "XrExE9yKIg1WjnnlVkGX",
+        "pqHfZKP75CvOlQylNhV4",
+        "hpp4J3VqNfWAUOO0d1Us",
+        "CwhRBWXzGAHq8TQ4Fs17"
       ],
       "usedVoiceNames": [
         "Jessica",
@@ -2972,14 +4899,22 @@
         "Laura",
         "Liam",
         "Arabella",
-        "Chris"
+        "Chris",
+        "Matilda",
+        "Bill",
+        "Bella",
+        "Roger"
       ],
       "usedTags": [
         "friendly",
         "excited",
         "playful",
         "cheerful",
-        "encouraging"
+        "encouraging",
+        "excited",
+        "cheerful",
+        "playful",
+        "friendly"
       ],
       "usedPhrases": [
         "Teacher's turn!",
@@ -2987,7 +4922,11 @@
         "Your turn, Teacher!",
         "You're up, Teacher!",
         "Ready, Teacher? It's your turn!",
-        "Go for it, Teacher!"
+        "Go for it, Teacher!",
+        "Next up, Teacher!",
+        "Step right up, Teacher!",
+        "Let's go, Teacher!",
+        "Over to you, Teacher!"
       ],
       "files": [
         "audio/players/teacher_v1.mp3",
@@ -2995,7 +4934,11 @@
         "audio/players/teacher_v3.mp3",
         "audio/players/teacher_v4.mp3",
         "audio/players/teacher_v5.mp3",
-        "audio/players/teacher_v6.mp3"
+        "audio/players/teacher_v6.mp3",
+        "audio/players/teacher_v7.mp3",
+        "audio/players/teacher_v8.mp3",
+        "audio/players/teacher_v9.mp3",
+        "audio/players/teacher_v10.mp3"
       ],
       "variations": [
         {
@@ -3073,6 +5016,58 @@
           "voice": {
             "id": "iP95p4xoKVk53GoZ742B",
             "name": "Chris",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 7,
+          "style": "excited",
+          "tag": "excited",
+          "phrase": "Next up, Teacher!",
+          "text": "[excited] Next up, Teacher!",
+          "file": "teacher_v7.mp3",
+          "voice": {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "name": "Matilda",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 8,
+          "style": "cheerful",
+          "tag": "cheerful",
+          "phrase": "Step right up, Teacher!",
+          "text": "[cheerful] Step right up, Teacher!",
+          "file": "teacher_v8.mp3",
+          "voice": {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "name": "Bill",
+            "gender": "MALE"
+          }
+        },
+        {
+          "version": 9,
+          "style": "playful",
+          "tag": "playful",
+          "phrase": "Let's go, Teacher!",
+          "text": "[playful] Let's go, Teacher!",
+          "file": "teacher_v9.mp3",
+          "voice": {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "name": "Bella",
+            "gender": "FEMALE"
+          }
+        },
+        {
+          "version": 10,
+          "style": "friendly",
+          "tag": "friendly",
+          "phrase": "Over to you, Teacher!",
+          "text": "[friendly] Over to you, Teacher!",
+          "file": "teacher_v10.mp3",
+          "voice": {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "name": "Roger",
             "gender": "MALE"
           }
         }

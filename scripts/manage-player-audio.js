@@ -62,7 +62,7 @@ const NEUTRAL_VOICES = [
 ];
 
 const ALL_VOICES = [...FEMALE_VOICES, ...MALE_VOICES, ...NEUTRAL_VOICES];
-const DEFAULT_VARIATION_COUNT = 6;
+const DEFAULT_VARIATION_COUNT = 10;
 
 const STYLE_TEMPLATES = [
   {
@@ -112,6 +112,38 @@ const STYLE_TEMPLATES = [
     tag: "encouraging",
     phraseTemplate: (name) => `Go for it, ${name}!`,
     promptTemplate: (name) => `[encouraging] Go for it, ${name}!`,
+  },
+  {
+    version: 7,
+    suffix: "_v7.mp3",
+    style: "excited",
+    tag: "excited",
+    phraseTemplate: (name) => `Next up, ${name}!`,
+    promptTemplate: (name) => `[excited] Next up, ${name}!`,
+  },
+  {
+    version: 8,
+    suffix: "_v8.mp3",
+    style: "cheerful",
+    tag: "cheerful",
+    phraseTemplate: (name) => `Step right up, ${name}!`,
+    promptTemplate: (name) => `[cheerful] Step right up, ${name}!`,
+  },
+  {
+    version: 9,
+    suffix: "_v9.mp3",
+    style: "playful",
+    tag: "playful",
+    phraseTemplate: (name) => `Let's go, ${name}!`,
+    promptTemplate: (name) => `[playful] Let's go, ${name}!`,
+  },
+  {
+    version: 10,
+    suffix: "_v10.mp3",
+    style: "friendly",
+    tag: "friendly",
+    phraseTemplate: (name) => `Over to you, ${name}!`,
+    promptTemplate: (name) => `[friendly] Over to you, ${name}!`,
   },
 ];
 
@@ -367,7 +399,8 @@ async function synthesizeToFile(item, apiKey) {
   };
 
   let attempt = 0;
-  while (attempt < 3) {
+  const maxAttempts = 5;
+  while (attempt < maxAttempts) {
     attempt++;
     try {
       const res = await fetch(url, {
@@ -378,6 +411,17 @@ async function synthesizeToFile(item, apiKey) {
         },
         body: JSON.stringify(payload),
       });
+
+      if (res.status === 429) {
+        const errText = await res.text();
+        if (attempt >= maxAttempts) {
+          throw new Error(`HTTP 429: ${errText}`);
+        }
+        const waitMs = 4000 * attempt;
+        console.warn(`[Retry ${attempt}/${maxAttempts}] ${item.fileName}: HTTP 429 rate limit. Backing off ${waitMs / 1000}s...`);
+        await new Promise((r) => setTimeout(r, waitMs));
+        continue;
+      }
 
       if (!res.ok) {
         const errText = await res.text();
@@ -391,9 +435,9 @@ async function synthesizeToFile(item, apiKey) {
       }
       return fs.statSync(item.filePath).size;
     } catch (err) {
-      if (attempt >= 3) throw err;
-      console.warn(`[Retry ${attempt}] ${item.fileName}: ${err.message}. Waiting 1s...`);
-      await new Promise((r) => setTimeout(r, 1000));
+      if (attempt >= maxAttempts) throw err;
+      console.warn(`[Retry ${attempt}] ${item.fileName}: ${err.message}. Waiting 1.5s...`);
+      await new Promise((r) => setTimeout(r, 1500));
     }
   }
 }
@@ -514,18 +558,23 @@ async function main() {
 
       console.log(`\n[Player Audio] Generating ${toGenerate.length} audio file(s) via ElevenLabs (${ELEVENLABS_MODEL_ID})...`);
 
+      const CONCURRENCY = 3;
       let completed = 0;
-      for (const item of toGenerate) {
-        completed++;
-        process.stdout.write(
-          `[${completed}/${toGenerate.length}] Synthesizing "${item.text}" (${item.voice.name} - ${item.voice.gender}) -> ${item.fileName}... `
-        );
-        const bytes = await synthesizeToFile(item, apiKey);
-        console.log(`(${Math.round(bytes / 1024)} KB)`);
+      let idx = 0;
 
-        // Small pause between calls
-        await new Promise((r) => setTimeout(r, 200));
+      async function worker() {
+        while (idx < toGenerate.length) {
+          const item = toGenerate[idx++];
+          const bytes = await synthesizeToFile(item, apiKey);
+          completed++;
+          console.log(
+            `[${completed}/${toGenerate.length}] "${item.text}" (${item.voice.name} - ${item.voice.gender}) -> ${item.fileName} (${Math.round(bytes / 1024)} KB)`
+          );
+          await new Promise((r) => setTimeout(r, 150));
+        }
       }
+
+      await Promise.all(Array.from({ length: CONCURRENCY }, () => worker()));
 
       console.log(`\n✅ Successfully generated ${toGenerate.length} audio files!`);
     }

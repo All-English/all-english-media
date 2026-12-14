@@ -1,0 +1,1561 @@
+{
+  "updatedAt": 1797258860269,
+  "updatedAtISO": "2026-12-14T14:34:20.269Z",
+  "totalFiles": 144,
+  "categories": {
+    "praise": {
+      "awesome": {
+        "phrase": "Awesome!",
+        "text": "[excited] Awesome!",
+        "variations": [
+          {
+            "version": 1,
+            "file": "awesome_v1.mp3",
+            "path": "audio/feedback/praise/awesome_v1.mp3",
+            "voice": {
+              "id": "cgSgspJ2msm6clMCkdW9",
+              "name": "Jessica",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 2,
+            "file": "awesome_v2.mp3",
+            "path": "audio/feedback/praise/awesome_v2.mp3",
+            "voice": {
+              "id": "TX3LPaxmHKxFdv7VOQHJ",
+              "name": "Liam",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 3,
+            "file": "awesome_v3.mp3",
+            "path": "audio/feedback/praise/awesome_v3.mp3",
+            "voice": {
+              "id": "FGY2WhTYpPnrIDTdsKH5",
+              "name": "Laura",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 4,
+            "file": "awesome_v4.mp3",
+            "path": "audio/feedback/praise/awesome_v4.mp3",
+            "voice": {
+              "id": "iP95p4xoKVk53GoZ742B",
+              "name": "Chris",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 5,
+            "file": "awesome_v5.mp3",
+            "path": "audio/feedback/praise/awesome_v5.mp3",
+            "voice": {
+              "id": "hpp4J3VqNfWAUOO0d1Us",
+              "name": "Bella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 6,
+            "file": "awesome_v6.mp3",
+            "path": "audio/feedback/praise/awesome_v6.mp3",
+            "voice": {
+              "id": "cjVigY5qzO86Huf0OWal",
+              "name": "Eric",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 7,
+            "file": "awesome_v7.mp3",
+            "path": "audio/feedback/praise/awesome_v7.mp3",
+            "voice": {
+              "id": "Z3R5wn05IrDiVCyEkUrK",
+              "name": "Arabella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 8,
+            "file": "awesome_v8.mp3",
+            "path": "audio/feedback/praise/awesome_v8.mp3",
+            "voice": {
+              "id": "N2lVS1w4EtoT3dr4eOWO",
+              "name": "Callum",
+              "gender": "MALE"
+            }
+          }
+        ]
+      },
+      "great_job": {
+        "phrase": "Great job!",
+        "text": "[cheerful] Great job!",
+        "variations": [
+          {
+            "version": 1,
+            "file": "great_job_v1.mp3",
+            "path": "audio/feedback/praise/great_job_v1.mp3",
+            "voice": {
+              "id": "FGY2WhTYpPnrIDTdsKH5",
+              "name": "Laura",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 2,
+            "file": "great_job_v2.mp3",
+            "path": "audio/feedback/praise/great_job_v2.mp3",
+            "voice": {
+              "id": "iP95p4xoKVk53GoZ742B",
+              "name": "Chris",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 3,
+            "file": "great_job_v3.mp3",
+            "path": "audio/feedback/praise/great_job_v3.mp3",
+            "voice": {
+              "id": "hpp4J3VqNfWAUOO0d1Us",
+              "name": "Bella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 4,
+            "file": "great_job_v4.mp3",
+            "path": "audio/feedback/praise/great_job_v4.mp3",
+            "voice": {
+              "id": "cjVigY5qzO86Huf0OWal",
+              "name": "Eric",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 5,
+            "file": "great_job_v5.mp3",
+            "path": "audio/feedback/praise/great_job_v5.mp3",
+            "voice": {
+              "id": "Z3R5wn05IrDiVCyEkUrK",
+              "name": "Arabella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 6,
+            "file": "great_job_v6.mp3",
+            "path": "audio/feedback/praise/great_job_v6.mp3",
+            "voice": {
+              "id": "N2lVS1w4EtoT3dr4eOWO",
+              "name": "Callum",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 7,
+            "file": "great_job_v7.mp3",
+            "path": "audio/feedback/praise/great_job_v7.mp3",
+            "voice": {
+              "id": "EXAVITQu4vr4xnSDxMaL",
+              "name": "Sarah",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 8,
+            "file": "great_job_v8.mp3",
+            "path": "audio/feedback/praise/great_job_v8.mp3",
+            "voice": {
+              "id": "bIHbv24MWmeRgasZH58o",
+              "name": "Will",
+              "gender": "MALE"
+            }
+          }
+        ]
+      },
+      "nailed_it": {
+        "phrase": "Nailed it!",
+        "text": "[playful] Nailed it!",
+        "variations": [
+          {
+            "version": 1,
+            "file": "nailed_it_v1.mp3",
+            "path": "audio/feedback/praise/nailed_it_v1.mp3",
+            "voice": {
+              "id": "hpp4J3VqNfWAUOO0d1Us",
+              "name": "Bella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 2,
+            "file": "nailed_it_v2.mp3",
+            "path": "audio/feedback/praise/nailed_it_v2.mp3",
+            "voice": {
+              "id": "cjVigY5qzO86Huf0OWal",
+              "name": "Eric",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 3,
+            "file": "nailed_it_v3.mp3",
+            "path": "audio/feedback/praise/nailed_it_v3.mp3",
+            "voice": {
+              "id": "Z3R5wn05IrDiVCyEkUrK",
+              "name": "Arabella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 4,
+            "file": "nailed_it_v4.mp3",
+            "path": "audio/feedback/praise/nailed_it_v4.mp3",
+            "voice": {
+              "id": "N2lVS1w4EtoT3dr4eOWO",
+              "name": "Callum",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 5,
+            "file": "nailed_it_v5.mp3",
+            "path": "audio/feedback/praise/nailed_it_v5.mp3",
+            "voice": {
+              "id": "EXAVITQu4vr4xnSDxMaL",
+              "name": "Sarah",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 6,
+            "file": "nailed_it_v6.mp3",
+            "path": "audio/feedback/praise/nailed_it_v6.mp3",
+            "voice": {
+              "id": "bIHbv24MWmeRgasZH58o",
+              "name": "Will",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 7,
+            "file": "nailed_it_v7.mp3",
+            "path": "audio/feedback/praise/nailed_it_v7.mp3",
+            "voice": {
+              "id": "XrExE9yKIg1WjnnlVkGX",
+              "name": "Matilda",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 8,
+            "file": "nailed_it_v8.mp3",
+            "path": "audio/feedback/praise/nailed_it_v8.mp3",
+            "voice": {
+              "id": "nPczCjzI2devNBz1zQrb",
+              "name": "Brian",
+              "gender": "MALE"
+            }
+          }
+        ]
+      },
+      "fantastic": {
+        "phrase": "Fantastic!",
+        "text": "[encouraging] Fantastic!",
+        "variations": [
+          {
+            "version": 1,
+            "file": "fantastic_v1.mp3",
+            "path": "audio/feedback/praise/fantastic_v1.mp3",
+            "voice": {
+              "id": "Z3R5wn05IrDiVCyEkUrK",
+              "name": "Arabella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 2,
+            "file": "fantastic_v2.mp3",
+            "path": "audio/feedback/praise/fantastic_v2.mp3",
+            "voice": {
+              "id": "N2lVS1w4EtoT3dr4eOWO",
+              "name": "Callum",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 3,
+            "file": "fantastic_v3.mp3",
+            "path": "audio/feedback/praise/fantastic_v3.mp3",
+            "voice": {
+              "id": "EXAVITQu4vr4xnSDxMaL",
+              "name": "Sarah",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 4,
+            "file": "fantastic_v4.mp3",
+            "path": "audio/feedback/praise/fantastic_v4.mp3",
+            "voice": {
+              "id": "bIHbv24MWmeRgasZH58o",
+              "name": "Will",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 5,
+            "file": "fantastic_v5.mp3",
+            "path": "audio/feedback/praise/fantastic_v5.mp3",
+            "voice": {
+              "id": "XrExE9yKIg1WjnnlVkGX",
+              "name": "Matilda",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 6,
+            "file": "fantastic_v6.mp3",
+            "path": "audio/feedback/praise/fantastic_v6.mp3",
+            "voice": {
+              "id": "nPczCjzI2devNBz1zQrb",
+              "name": "Brian",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 7,
+            "file": "fantastic_v7.mp3",
+            "path": "audio/feedback/praise/fantastic_v7.mp3",
+            "voice": {
+              "id": "cgSgspJ2msm6clMCkdW9",
+              "name": "Jessica",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 8,
+            "file": "fantastic_v8.mp3",
+            "path": "audio/feedback/praise/fantastic_v8.mp3",
+            "voice": {
+              "id": "pqHfZKP75CvOlQylNhV4",
+              "name": "Bill",
+              "gender": "MALE"
+            }
+          }
+        ]
+      },
+      "nice_reading": {
+        "phrase": "Nice reading!",
+        "text": "[friendly] Nice reading!",
+        "variations": [
+          {
+            "version": 1,
+            "file": "nice_reading_v1.mp3",
+            "path": "audio/feedback/praise/nice_reading_v1.mp3",
+            "voice": {
+              "id": "EXAVITQu4vr4xnSDxMaL",
+              "name": "Sarah",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 2,
+            "file": "nice_reading_v2.mp3",
+            "path": "audio/feedback/praise/nice_reading_v2.mp3",
+            "voice": {
+              "id": "bIHbv24MWmeRgasZH58o",
+              "name": "Will",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 3,
+            "file": "nice_reading_v3.mp3",
+            "path": "audio/feedback/praise/nice_reading_v3.mp3",
+            "voice": {
+              "id": "XrExE9yKIg1WjnnlVkGX",
+              "name": "Matilda",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 4,
+            "file": "nice_reading_v4.mp3",
+            "path": "audio/feedback/praise/nice_reading_v4.mp3",
+            "voice": {
+              "id": "nPczCjzI2devNBz1zQrb",
+              "name": "Brian",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 5,
+            "file": "nice_reading_v5.mp3",
+            "path": "audio/feedback/praise/nice_reading_v5.mp3",
+            "voice": {
+              "id": "cgSgspJ2msm6clMCkdW9",
+              "name": "Jessica",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 6,
+            "file": "nice_reading_v6.mp3",
+            "path": "audio/feedback/praise/nice_reading_v6.mp3",
+            "voice": {
+              "id": "pqHfZKP75CvOlQylNhV4",
+              "name": "Bill",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 7,
+            "file": "nice_reading_v7.mp3",
+            "path": "audio/feedback/praise/nice_reading_v7.mp3",
+            "voice": {
+              "id": "FGY2WhTYpPnrIDTdsKH5",
+              "name": "Laura",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 8,
+            "file": "nice_reading_v8.mp3",
+            "path": "audio/feedback/praise/nice_reading_v8.mp3",
+            "voice": {
+              "id": "CwhRBWXzGAHq8TQ4Fs17",
+              "name": "Roger",
+              "gender": "MALE"
+            }
+          }
+        ]
+      },
+      "brilliant": {
+        "phrase": "Brilliant!",
+        "text": "[excited] Brilliant!",
+        "variations": [
+          {
+            "version": 1,
+            "file": "brilliant_v1.mp3",
+            "path": "audio/feedback/praise/brilliant_v1.mp3",
+            "voice": {
+              "id": "XrExE9yKIg1WjnnlVkGX",
+              "name": "Matilda",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 2,
+            "file": "brilliant_v2.mp3",
+            "path": "audio/feedback/praise/brilliant_v2.mp3",
+            "voice": {
+              "id": "nPczCjzI2devNBz1zQrb",
+              "name": "Brian",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 3,
+            "file": "brilliant_v3.mp3",
+            "path": "audio/feedback/praise/brilliant_v3.mp3",
+            "voice": {
+              "id": "cgSgspJ2msm6clMCkdW9",
+              "name": "Jessica",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 4,
+            "file": "brilliant_v4.mp3",
+            "path": "audio/feedback/praise/brilliant_v4.mp3",
+            "voice": {
+              "id": "pqHfZKP75CvOlQylNhV4",
+              "name": "Bill",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 5,
+            "file": "brilliant_v5.mp3",
+            "path": "audio/feedback/praise/brilliant_v5.mp3",
+            "voice": {
+              "id": "FGY2WhTYpPnrIDTdsKH5",
+              "name": "Laura",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 6,
+            "file": "brilliant_v6.mp3",
+            "path": "audio/feedback/praise/brilliant_v6.mp3",
+            "voice": {
+              "id": "CwhRBWXzGAHq8TQ4Fs17",
+              "name": "Roger",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 7,
+            "file": "brilliant_v7.mp3",
+            "path": "audio/feedback/praise/brilliant_v7.mp3",
+            "voice": {
+              "id": "hpp4J3VqNfWAUOO0d1Us",
+              "name": "Bella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 8,
+            "file": "brilliant_v8.mp3",
+            "path": "audio/feedback/praise/brilliant_v8.mp3",
+            "voice": {
+              "id": "TX3LPaxmHKxFdv7VOQHJ",
+              "name": "Liam",
+              "gender": "MALE"
+            }
+          }
+        ]
+      }
+    },
+    "streak": {
+      "two_in_a_row": {
+        "phrase": "Two in a row!",
+        "text": "[excited] Two in a row!",
+        "variations": [
+          {
+            "version": 1,
+            "file": "two_in_a_row_v1.mp3",
+            "path": "audio/feedback/streak/two_in_a_row_v1.mp3",
+            "voice": {
+              "id": "cgSgspJ2msm6clMCkdW9",
+              "name": "Jessica",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 2,
+            "file": "two_in_a_row_v2.mp3",
+            "path": "audio/feedback/streak/two_in_a_row_v2.mp3",
+            "voice": {
+              "id": "pqHfZKP75CvOlQylNhV4",
+              "name": "Bill",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 3,
+            "file": "two_in_a_row_v3.mp3",
+            "path": "audio/feedback/streak/two_in_a_row_v3.mp3",
+            "voice": {
+              "id": "FGY2WhTYpPnrIDTdsKH5",
+              "name": "Laura",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 4,
+            "file": "two_in_a_row_v4.mp3",
+            "path": "audio/feedback/streak/two_in_a_row_v4.mp3",
+            "voice": {
+              "id": "CwhRBWXzGAHq8TQ4Fs17",
+              "name": "Roger",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 5,
+            "file": "two_in_a_row_v5.mp3",
+            "path": "audio/feedback/streak/two_in_a_row_v5.mp3",
+            "voice": {
+              "id": "hpp4J3VqNfWAUOO0d1Us",
+              "name": "Bella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 6,
+            "file": "two_in_a_row_v6.mp3",
+            "path": "audio/feedback/streak/two_in_a_row_v6.mp3",
+            "voice": {
+              "id": "TX3LPaxmHKxFdv7VOQHJ",
+              "name": "Liam",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 7,
+            "file": "two_in_a_row_v7.mp3",
+            "path": "audio/feedback/streak/two_in_a_row_v7.mp3",
+            "voice": {
+              "id": "Z3R5wn05IrDiVCyEkUrK",
+              "name": "Arabella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 8,
+            "file": "two_in_a_row_v8.mp3",
+            "path": "audio/feedback/streak/two_in_a_row_v8.mp3",
+            "voice": {
+              "id": "iP95p4xoKVk53GoZ742B",
+              "name": "Chris",
+              "gender": "MALE"
+            }
+          }
+        ]
+      },
+      "three_in_a_row": {
+        "phrase": "Three in a row!",
+        "text": "[excited] Three in a row!",
+        "variations": [
+          {
+            "version": 1,
+            "file": "three_in_a_row_v1.mp3",
+            "path": "audio/feedback/streak/three_in_a_row_v1.mp3",
+            "voice": {
+              "id": "FGY2WhTYpPnrIDTdsKH5",
+              "name": "Laura",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 2,
+            "file": "three_in_a_row_v2.mp3",
+            "path": "audio/feedback/streak/three_in_a_row_v2.mp3",
+            "voice": {
+              "id": "CwhRBWXzGAHq8TQ4Fs17",
+              "name": "Roger",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 3,
+            "file": "three_in_a_row_v3.mp3",
+            "path": "audio/feedback/streak/three_in_a_row_v3.mp3",
+            "voice": {
+              "id": "hpp4J3VqNfWAUOO0d1Us",
+              "name": "Bella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 4,
+            "file": "three_in_a_row_v4.mp3",
+            "path": "audio/feedback/streak/three_in_a_row_v4.mp3",
+            "voice": {
+              "id": "TX3LPaxmHKxFdv7VOQHJ",
+              "name": "Liam",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 5,
+            "file": "three_in_a_row_v5.mp3",
+            "path": "audio/feedback/streak/three_in_a_row_v5.mp3",
+            "voice": {
+              "id": "Z3R5wn05IrDiVCyEkUrK",
+              "name": "Arabella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 6,
+            "file": "three_in_a_row_v6.mp3",
+            "path": "audio/feedback/streak/three_in_a_row_v6.mp3",
+            "voice": {
+              "id": "iP95p4xoKVk53GoZ742B",
+              "name": "Chris",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 7,
+            "file": "three_in_a_row_v7.mp3",
+            "path": "audio/feedback/streak/three_in_a_row_v7.mp3",
+            "voice": {
+              "id": "EXAVITQu4vr4xnSDxMaL",
+              "name": "Sarah",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 8,
+            "file": "three_in_a_row_v8.mp3",
+            "path": "audio/feedback/streak/three_in_a_row_v8.mp3",
+            "voice": {
+              "id": "cjVigY5qzO86Huf0OWal",
+              "name": "Eric",
+              "gender": "MALE"
+            }
+          }
+        ]
+      },
+      "on_a_roll": {
+        "phrase": "You're on a roll!",
+        "text": "[playful] You're on a roll!",
+        "variations": [
+          {
+            "version": 1,
+            "file": "on_a_roll_v1.mp3",
+            "path": "audio/feedback/streak/on_a_roll_v1.mp3",
+            "voice": {
+              "id": "hpp4J3VqNfWAUOO0d1Us",
+              "name": "Bella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 2,
+            "file": "on_a_roll_v2.mp3",
+            "path": "audio/feedback/streak/on_a_roll_v2.mp3",
+            "voice": {
+              "id": "TX3LPaxmHKxFdv7VOQHJ",
+              "name": "Liam",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 3,
+            "file": "on_a_roll_v3.mp3",
+            "path": "audio/feedback/streak/on_a_roll_v3.mp3",
+            "voice": {
+              "id": "Z3R5wn05IrDiVCyEkUrK",
+              "name": "Arabella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 4,
+            "file": "on_a_roll_v4.mp3",
+            "path": "audio/feedback/streak/on_a_roll_v4.mp3",
+            "voice": {
+              "id": "iP95p4xoKVk53GoZ742B",
+              "name": "Chris",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 5,
+            "file": "on_a_roll_v5.mp3",
+            "path": "audio/feedback/streak/on_a_roll_v5.mp3",
+            "voice": {
+              "id": "EXAVITQu4vr4xnSDxMaL",
+              "name": "Sarah",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 6,
+            "file": "on_a_roll_v6.mp3",
+            "path": "audio/feedback/streak/on_a_roll_v6.mp3",
+            "voice": {
+              "id": "cjVigY5qzO86Huf0OWal",
+              "name": "Eric",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 7,
+            "file": "on_a_roll_v7.mp3",
+            "path": "audio/feedback/streak/on_a_roll_v7.mp3",
+            "voice": {
+              "id": "XrExE9yKIg1WjnnlVkGX",
+              "name": "Matilda",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 8,
+            "file": "on_a_roll_v8.mp3",
+            "path": "audio/feedback/streak/on_a_roll_v8.mp3",
+            "voice": {
+              "id": "N2lVS1w4EtoT3dr4eOWO",
+              "name": "Callum",
+              "gender": "MALE"
+            }
+          }
+        ]
+      },
+      "unstoppable": {
+        "phrase": "Unstoppable!",
+        "text": "[excited] Unstoppable!",
+        "variations": [
+          {
+            "version": 1,
+            "file": "unstoppable_v1.mp3",
+            "path": "audio/feedback/streak/unstoppable_v1.mp3",
+            "voice": {
+              "id": "Z3R5wn05IrDiVCyEkUrK",
+              "name": "Arabella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 2,
+            "file": "unstoppable_v2.mp3",
+            "path": "audio/feedback/streak/unstoppable_v2.mp3",
+            "voice": {
+              "id": "iP95p4xoKVk53GoZ742B",
+              "name": "Chris",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 3,
+            "file": "unstoppable_v3.mp3",
+            "path": "audio/feedback/streak/unstoppable_v3.mp3",
+            "voice": {
+              "id": "EXAVITQu4vr4xnSDxMaL",
+              "name": "Sarah",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 4,
+            "file": "unstoppable_v4.mp3",
+            "path": "audio/feedback/streak/unstoppable_v4.mp3",
+            "voice": {
+              "id": "cjVigY5qzO86Huf0OWal",
+              "name": "Eric",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 5,
+            "file": "unstoppable_v5.mp3",
+            "path": "audio/feedback/streak/unstoppable_v5.mp3",
+            "voice": {
+              "id": "XrExE9yKIg1WjnnlVkGX",
+              "name": "Matilda",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 6,
+            "file": "unstoppable_v6.mp3",
+            "path": "audio/feedback/streak/unstoppable_v6.mp3",
+            "voice": {
+              "id": "N2lVS1w4EtoT3dr4eOWO",
+              "name": "Callum",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 7,
+            "file": "unstoppable_v7.mp3",
+            "path": "audio/feedback/streak/unstoppable_v7.mp3",
+            "voice": {
+              "id": "cgSgspJ2msm6clMCkdW9",
+              "name": "Jessica",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 8,
+            "file": "unstoppable_v8.mp3",
+            "path": "audio/feedback/streak/unstoppable_v8.mp3",
+            "voice": {
+              "id": "bIHbv24MWmeRgasZH58o",
+              "name": "Will",
+              "gender": "MALE"
+            }
+          }
+        ]
+      },
+      "what_a_streak": {
+        "phrase": "What a streak!",
+        "text": "[cheerful] What a streak!",
+        "variations": [
+          {
+            "version": 1,
+            "file": "what_a_streak_v1.mp3",
+            "path": "audio/feedback/streak/what_a_streak_v1.mp3",
+            "voice": {
+              "id": "EXAVITQu4vr4xnSDxMaL",
+              "name": "Sarah",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 2,
+            "file": "what_a_streak_v2.mp3",
+            "path": "audio/feedback/streak/what_a_streak_v2.mp3",
+            "voice": {
+              "id": "cjVigY5qzO86Huf0OWal",
+              "name": "Eric",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 3,
+            "file": "what_a_streak_v3.mp3",
+            "path": "audio/feedback/streak/what_a_streak_v3.mp3",
+            "voice": {
+              "id": "XrExE9yKIg1WjnnlVkGX",
+              "name": "Matilda",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 4,
+            "file": "what_a_streak_v4.mp3",
+            "path": "audio/feedback/streak/what_a_streak_v4.mp3",
+            "voice": {
+              "id": "N2lVS1w4EtoT3dr4eOWO",
+              "name": "Callum",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 5,
+            "file": "what_a_streak_v5.mp3",
+            "path": "audio/feedback/streak/what_a_streak_v5.mp3",
+            "voice": {
+              "id": "cgSgspJ2msm6clMCkdW9",
+              "name": "Jessica",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 6,
+            "file": "what_a_streak_v6.mp3",
+            "path": "audio/feedback/streak/what_a_streak_v6.mp3",
+            "voice": {
+              "id": "bIHbv24MWmeRgasZH58o",
+              "name": "Will",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 7,
+            "file": "what_a_streak_v7.mp3",
+            "path": "audio/feedback/streak/what_a_streak_v7.mp3",
+            "voice": {
+              "id": "FGY2WhTYpPnrIDTdsKH5",
+              "name": "Laura",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 8,
+            "file": "what_a_streak_v8.mp3",
+            "path": "audio/feedback/streak/what_a_streak_v8.mp3",
+            "voice": {
+              "id": "nPczCjzI2devNBz1zQrb",
+              "name": "Brian",
+              "gender": "MALE"
+            }
+          }
+        ]
+      },
+      "on_fire": {
+        "phrase": "On fire!",
+        "text": "[excited] On fire!",
+        "variations": [
+          {
+            "version": 1,
+            "file": "on_fire_v1.mp3",
+            "path": "audio/feedback/streak/on_fire_v1.mp3",
+            "voice": {
+              "id": "XrExE9yKIg1WjnnlVkGX",
+              "name": "Matilda",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 2,
+            "file": "on_fire_v2.mp3",
+            "path": "audio/feedback/streak/on_fire_v2.mp3",
+            "voice": {
+              "id": "N2lVS1w4EtoT3dr4eOWO",
+              "name": "Callum",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 3,
+            "file": "on_fire_v3.mp3",
+            "path": "audio/feedback/streak/on_fire_v3.mp3",
+            "voice": {
+              "id": "cgSgspJ2msm6clMCkdW9",
+              "name": "Jessica",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 4,
+            "file": "on_fire_v4.mp3",
+            "path": "audio/feedback/streak/on_fire_v4.mp3",
+            "voice": {
+              "id": "bIHbv24MWmeRgasZH58o",
+              "name": "Will",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 5,
+            "file": "on_fire_v5.mp3",
+            "path": "audio/feedback/streak/on_fire_v5.mp3",
+            "voice": {
+              "id": "FGY2WhTYpPnrIDTdsKH5",
+              "name": "Laura",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 6,
+            "file": "on_fire_v6.mp3",
+            "path": "audio/feedback/streak/on_fire_v6.mp3",
+            "voice": {
+              "id": "nPczCjzI2devNBz1zQrb",
+              "name": "Brian",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 7,
+            "file": "on_fire_v7.mp3",
+            "path": "audio/feedback/streak/on_fire_v7.mp3",
+            "voice": {
+              "id": "hpp4J3VqNfWAUOO0d1Us",
+              "name": "Bella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 8,
+            "file": "on_fire_v8.mp3",
+            "path": "audio/feedback/streak/on_fire_v8.mp3",
+            "voice": {
+              "id": "pqHfZKP75CvOlQylNhV4",
+              "name": "Bill",
+              "gender": "MALE"
+            }
+          }
+        ]
+      }
+    },
+    "try_again": {
+      "almost": {
+        "phrase": "Almost!",
+        "text": "[friendly] Almost!",
+        "variations": [
+          {
+            "version": 1,
+            "file": "almost_v1.mp3",
+            "path": "audio/feedback/try_again/almost_v1.mp3",
+            "voice": {
+              "id": "cgSgspJ2msm6clMCkdW9",
+              "name": "Jessica",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 2,
+            "file": "almost_v2.mp3",
+            "path": "audio/feedback/try_again/almost_v2.mp3",
+            "voice": {
+              "id": "bIHbv24MWmeRgasZH58o",
+              "name": "Will",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 3,
+            "file": "almost_v3.mp3",
+            "path": "audio/feedback/try_again/almost_v3.mp3",
+            "voice": {
+              "id": "FGY2WhTYpPnrIDTdsKH5",
+              "name": "Laura",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 4,
+            "file": "almost_v4.mp3",
+            "path": "audio/feedback/try_again/almost_v4.mp3",
+            "voice": {
+              "id": "nPczCjzI2devNBz1zQrb",
+              "name": "Brian",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 5,
+            "file": "almost_v5.mp3",
+            "path": "audio/feedback/try_again/almost_v5.mp3",
+            "voice": {
+              "id": "hpp4J3VqNfWAUOO0d1Us",
+              "name": "Bella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 6,
+            "file": "almost_v6.mp3",
+            "path": "audio/feedback/try_again/almost_v6.mp3",
+            "voice": {
+              "id": "pqHfZKP75CvOlQylNhV4",
+              "name": "Bill",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 7,
+            "file": "almost_v7.mp3",
+            "path": "audio/feedback/try_again/almost_v7.mp3",
+            "voice": {
+              "id": "Z3R5wn05IrDiVCyEkUrK",
+              "name": "Arabella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 8,
+            "file": "almost_v8.mp3",
+            "path": "audio/feedback/try_again/almost_v8.mp3",
+            "voice": {
+              "id": "CwhRBWXzGAHq8TQ4Fs17",
+              "name": "Roger",
+              "gender": "MALE"
+            }
+          }
+        ]
+      },
+      "so_close": {
+        "phrase": "So close!",
+        "text": "[encouraging] So close!",
+        "variations": [
+          {
+            "version": 1,
+            "file": "so_close_v1.mp3",
+            "path": "audio/feedback/try_again/so_close_v1.mp3",
+            "voice": {
+              "id": "FGY2WhTYpPnrIDTdsKH5",
+              "name": "Laura",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 2,
+            "file": "so_close_v2.mp3",
+            "path": "audio/feedback/try_again/so_close_v2.mp3",
+            "voice": {
+              "id": "nPczCjzI2devNBz1zQrb",
+              "name": "Brian",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 3,
+            "file": "so_close_v3.mp3",
+            "path": "audio/feedback/try_again/so_close_v3.mp3",
+            "voice": {
+              "id": "hpp4J3VqNfWAUOO0d1Us",
+              "name": "Bella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 4,
+            "file": "so_close_v4.mp3",
+            "path": "audio/feedback/try_again/so_close_v4.mp3",
+            "voice": {
+              "id": "pqHfZKP75CvOlQylNhV4",
+              "name": "Bill",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 5,
+            "file": "so_close_v5.mp3",
+            "path": "audio/feedback/try_again/so_close_v5.mp3",
+            "voice": {
+              "id": "Z3R5wn05IrDiVCyEkUrK",
+              "name": "Arabella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 6,
+            "file": "so_close_v6.mp3",
+            "path": "audio/feedback/try_again/so_close_v6.mp3",
+            "voice": {
+              "id": "CwhRBWXzGAHq8TQ4Fs17",
+              "name": "Roger",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 7,
+            "file": "so_close_v7.mp3",
+            "path": "audio/feedback/try_again/so_close_v7.mp3",
+            "voice": {
+              "id": "EXAVITQu4vr4xnSDxMaL",
+              "name": "Sarah",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 8,
+            "file": "so_close_v8.mp3",
+            "path": "audio/feedback/try_again/so_close_v8.mp3",
+            "voice": {
+              "id": "TX3LPaxmHKxFdv7VOQHJ",
+              "name": "Liam",
+              "gender": "MALE"
+            }
+          }
+        ]
+      },
+      "nice_try": {
+        "phrase": "Nice try!",
+        "text": "[friendly] Nice try!",
+        "variations": [
+          {
+            "version": 1,
+            "file": "nice_try_v1.mp3",
+            "path": "audio/feedback/try_again/nice_try_v1.mp3",
+            "voice": {
+              "id": "hpp4J3VqNfWAUOO0d1Us",
+              "name": "Bella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 2,
+            "file": "nice_try_v2.mp3",
+            "path": "audio/feedback/try_again/nice_try_v2.mp3",
+            "voice": {
+              "id": "pqHfZKP75CvOlQylNhV4",
+              "name": "Bill",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 3,
+            "file": "nice_try_v3.mp3",
+            "path": "audio/feedback/try_again/nice_try_v3.mp3",
+            "voice": {
+              "id": "Z3R5wn05IrDiVCyEkUrK",
+              "name": "Arabella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 4,
+            "file": "nice_try_v4.mp3",
+            "path": "audio/feedback/try_again/nice_try_v4.mp3",
+            "voice": {
+              "id": "CwhRBWXzGAHq8TQ4Fs17",
+              "name": "Roger",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 5,
+            "file": "nice_try_v5.mp3",
+            "path": "audio/feedback/try_again/nice_try_v5.mp3",
+            "voice": {
+              "id": "EXAVITQu4vr4xnSDxMaL",
+              "name": "Sarah",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 6,
+            "file": "nice_try_v6.mp3",
+            "path": "audio/feedback/try_again/nice_try_v6.mp3",
+            "voice": {
+              "id": "TX3LPaxmHKxFdv7VOQHJ",
+              "name": "Liam",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 7,
+            "file": "nice_try_v7.mp3",
+            "path": "audio/feedback/try_again/nice_try_v7.mp3",
+            "voice": {
+              "id": "XrExE9yKIg1WjnnlVkGX",
+              "name": "Matilda",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 8,
+            "file": "nice_try_v8.mp3",
+            "path": "audio/feedback/try_again/nice_try_v8.mp3",
+            "voice": {
+              "id": "iP95p4xoKVk53GoZ742B",
+              "name": "Chris",
+              "gender": "MALE"
+            }
+          }
+        ]
+      },
+      "next_time": {
+        "phrase": "You've got this next time!",
+        "text": "[encouraging] You've got this next time!",
+        "variations": [
+          {
+            "version": 1,
+            "file": "next_time_v1.mp3",
+            "path": "audio/feedback/try_again/next_time_v1.mp3",
+            "voice": {
+              "id": "Z3R5wn05IrDiVCyEkUrK",
+              "name": "Arabella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 2,
+            "file": "next_time_v2.mp3",
+            "path": "audio/feedback/try_again/next_time_v2.mp3",
+            "voice": {
+              "id": "CwhRBWXzGAHq8TQ4Fs17",
+              "name": "Roger",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 3,
+            "file": "next_time_v3.mp3",
+            "path": "audio/feedback/try_again/next_time_v3.mp3",
+            "voice": {
+              "id": "EXAVITQu4vr4xnSDxMaL",
+              "name": "Sarah",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 4,
+            "file": "next_time_v4.mp3",
+            "path": "audio/feedback/try_again/next_time_v4.mp3",
+            "voice": {
+              "id": "TX3LPaxmHKxFdv7VOQHJ",
+              "name": "Liam",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 5,
+            "file": "next_time_v5.mp3",
+            "path": "audio/feedback/try_again/next_time_v5.mp3",
+            "voice": {
+              "id": "XrExE9yKIg1WjnnlVkGX",
+              "name": "Matilda",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 6,
+            "file": "next_time_v6.mp3",
+            "path": "audio/feedback/try_again/next_time_v6.mp3",
+            "voice": {
+              "id": "iP95p4xoKVk53GoZ742B",
+              "name": "Chris",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 7,
+            "file": "next_time_v7.mp3",
+            "path": "audio/feedback/try_again/next_time_v7.mp3",
+            "voice": {
+              "id": "cgSgspJ2msm6clMCkdW9",
+              "name": "Jessica",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 8,
+            "file": "next_time_v8.mp3",
+            "path": "audio/feedback/try_again/next_time_v8.mp3",
+            "voice": {
+              "id": "cjVigY5qzO86Huf0OWal",
+              "name": "Eric",
+              "gender": "MALE"
+            }
+          }
+        ]
+      },
+      "oops_try_again": {
+        "phrase": "Oops! Try again!",
+        "text": "[playful] Oops! Try again!",
+        "variations": [
+          {
+            "version": 1,
+            "file": "oops_try_again_v1.mp3",
+            "path": "audio/feedback/try_again/oops_try_again_v1.mp3",
+            "voice": {
+              "id": "EXAVITQu4vr4xnSDxMaL",
+              "name": "Sarah",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 2,
+            "file": "oops_try_again_v2.mp3",
+            "path": "audio/feedback/try_again/oops_try_again_v2.mp3",
+            "voice": {
+              "id": "TX3LPaxmHKxFdv7VOQHJ",
+              "name": "Liam",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 3,
+            "file": "oops_try_again_v3.mp3",
+            "path": "audio/feedback/try_again/oops_try_again_v3.mp3",
+            "voice": {
+              "id": "XrExE9yKIg1WjnnlVkGX",
+              "name": "Matilda",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 4,
+            "file": "oops_try_again_v4.mp3",
+            "path": "audio/feedback/try_again/oops_try_again_v4.mp3",
+            "voice": {
+              "id": "iP95p4xoKVk53GoZ742B",
+              "name": "Chris",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 5,
+            "file": "oops_try_again_v5.mp3",
+            "path": "audio/feedback/try_again/oops_try_again_v5.mp3",
+            "voice": {
+              "id": "cgSgspJ2msm6clMCkdW9",
+              "name": "Jessica",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 6,
+            "file": "oops_try_again_v6.mp3",
+            "path": "audio/feedback/try_again/oops_try_again_v6.mp3",
+            "voice": {
+              "id": "cjVigY5qzO86Huf0OWal",
+              "name": "Eric",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 7,
+            "file": "oops_try_again_v7.mp3",
+            "path": "audio/feedback/try_again/oops_try_again_v7.mp3",
+            "voice": {
+              "id": "FGY2WhTYpPnrIDTdsKH5",
+              "name": "Laura",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 8,
+            "file": "oops_try_again_v8.mp3",
+            "path": "audio/feedback/try_again/oops_try_again_v8.mp3",
+            "voice": {
+              "id": "N2lVS1w4EtoT3dr4eOWO",
+              "name": "Callum",
+              "gender": "MALE"
+            }
+          }
+        ]
+      },
+      "good_effort": {
+        "phrase": "Good effort!",
+        "text": "[friendly] Good effort!",
+        "variations": [
+          {
+            "version": 1,
+            "file": "good_effort_v1.mp3",
+            "path": "audio/feedback/try_again/good_effort_v1.mp3",
+            "voice": {
+              "id": "XrExE9yKIg1WjnnlVkGX",
+              "name": "Matilda",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 2,
+            "file": "good_effort_v2.mp3",
+            "path": "audio/feedback/try_again/good_effort_v2.mp3",
+            "voice": {
+              "id": "iP95p4xoKVk53GoZ742B",
+              "name": "Chris",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 3,
+            "file": "good_effort_v3.mp3",
+            "path": "audio/feedback/try_again/good_effort_v3.mp3",
+            "voice": {
+              "id": "cgSgspJ2msm6clMCkdW9",
+              "name": "Jessica",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 4,
+            "file": "good_effort_v4.mp3",
+            "path": "audio/feedback/try_again/good_effort_v4.mp3",
+            "voice": {
+              "id": "cjVigY5qzO86Huf0OWal",
+              "name": "Eric",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 5,
+            "file": "good_effort_v5.mp3",
+            "path": "audio/feedback/try_again/good_effort_v5.mp3",
+            "voice": {
+              "id": "FGY2WhTYpPnrIDTdsKH5",
+              "name": "Laura",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 6,
+            "file": "good_effort_v6.mp3",
+            "path": "audio/feedback/try_again/good_effort_v6.mp3",
+            "voice": {
+              "id": "N2lVS1w4EtoT3dr4eOWO",
+              "name": "Callum",
+              "gender": "MALE"
+            }
+          },
+          {
+            "version": 7,
+            "file": "good_effort_v7.mp3",
+            "path": "audio/feedback/try_again/good_effort_v7.mp3",
+            "voice": {
+              "id": "hpp4J3VqNfWAUOO0d1Us",
+              "name": "Bella",
+              "gender": "FEMALE"
+            }
+          },
+          {
+            "version": 8,
+            "file": "good_effort_v8.mp3",
+            "path": "audio/feedback/try_again/good_effort_v8.mp3",
+            "voice": {
+              "id": "bIHbv24MWmeRgasZH58o",
+              "name": "Will",
+              "gender": "MALE"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

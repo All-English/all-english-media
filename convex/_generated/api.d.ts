@@ -8,8 +8,10 @@
  * @module
  */
 
+import type * as crons from "../crons.js";
 import type * as http from "../http.js";
 import type * as leaderboard from "../leaderboard.js";
+import type * as razzmatazz from "../razzmatazz.js";
 import type * as sync from "../sync.js";
 
 import type {
@@ -19,8 +21,10 @@ import type {
 } from "convex/server";
 
 declare const fullApi: ApiFromModules<{
+  crons: typeof crons;
   http: typeof http;
   leaderboard: typeof leaderboard;
+  razzmatazz: typeof razzmatazz;
   sync: typeof sync;
 }>;
 

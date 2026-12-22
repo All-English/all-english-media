@@ -78,6 +78,44 @@ http.route({
         value = await ctx.runQuery(api.leaderboard.getGameStats, argsWithOrigin);
       } else if (fnPath === "leaderboard:saveGameStats") {
         value = await ctx.runMutation(api.leaderboard.saveGameStats, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:verifyWorkspace") {
+        value = await ctx.runQuery(api.razzmatazz.verifyWorkspace, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:getDashboard") {
+        value = await ctx.runQuery(api.razzmatazz.getDashboard, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:getQuiz") {
+        value = await ctx.runQuery(api.razzmatazz.getQuiz, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:getResult") {
+        value = await ctx.runQuery(api.razzmatazz.getResult, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:createQuiz") {
+        value = await ctx.runMutation(api.razzmatazz.createQuiz, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:updateQuiz") {
+        value = await ctx.runMutation(api.razzmatazz.updateQuiz, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:moveQuizzes") {
+        value = await ctx.runMutation(api.razzmatazz.moveQuizzes, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:toggleFavorite") {
+        value = await ctx.runMutation(api.razzmatazz.toggleFavorite, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:softDeleteQuizzes") {
+        value = await ctx.runMutation(api.razzmatazz.softDeleteQuizzes, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:restoreQuizzes") {
+        value = await ctx.runMutation(api.razzmatazz.restoreQuizzes, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:permanentDeleteQuizzes") {
+        value = await ctx.runMutation(api.razzmatazz.permanentDeleteQuizzes, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:duplicateQuiz") {
+        value = await ctx.runMutation(api.razzmatazz.duplicateQuiz, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:combineQuizzes") {
+        value = await ctx.runMutation(api.razzmatazz.combineQuizzes, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:createFolder") {
+        value = await ctx.runMutation(api.razzmatazz.createFolder, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:renameFolder") {
+        value = await ctx.runMutation(api.razzmatazz.renameFolder, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:deleteFolder") {
+        value = await ctx.runMutation(api.razzmatazz.deleteFolder, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:saveResult") {
+        value = await ctx.runMutation(api.razzmatazz.saveResult, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:deleteResult") {
+        value = await ctx.runMutation(api.razzmatazz.deleteResult, argsWithOrigin);
+      } else if (fnPath === "razzmatazz:updateSettings") {
+        value = await ctx.runMutation(api.razzmatazz.updateSettings, argsWithOrigin);
       } else {
         return new Response(
           JSON.stringify({ status: "error", errorMessage: "Unknown sync endpoint" }),
